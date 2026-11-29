@@ -5812,7 +5812,42 @@
       "push": {
         "branch": "claude/adoring-fermi-3ec2y3"
       }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "07:14",
+      "model": "claude-opus-4.8",
+      "status": "success",
+      "duration_seconds": 912,
+      "tokens_estimated": 280000,
+      "response_size_kb": 25.8,
+      "tool_calls": {
+        "WebFetch": 23,
+        "WebSearch": 50,
+        "Read": 0,
+        "Write": 2,
+        "Bash": 32
+      },
+      "news_count": {
+        "global": 12,
+        "domestic": 12
+      },
+      "source_url_coverage": "24/24",
+      "sources_attempted": {
+        "Stooq (curl CSV 13종)": "fail:403 proxy-tunnel",
+        "Yahoo Finance (WebFetch 14종 + curl)": "fail:dns-blocked 0/14",
+        "Stooq/Investing/TradingEconomics/CNBC/GoogleFinance (WebFetch)": "fail:dns-blocked 0/5",
+        "substack/swingfolio (WebFetch)": "fail:dns-blocked 0/2",
+        "raw.githubusercontent (context.md/schema.json)": "2/2",
+        "local repo (guides 5종 + schema + whitelist 3종)": "9/9",
+        "WebSearch": "50/50",
+        "CI validator (validate-briefing.mjs)": "pass:HARD-0"
+      },
+      "masking_used": [],
+      "push": {
+        "branch": "claude/adoring-fermi-6vqd0f"
+      }
     }
   ],
-  "updatedAt": "2026-11-29T07:03:00+09:00"
+  "updatedAt": "2026-11-30T07:14:00+09:00"
 }
