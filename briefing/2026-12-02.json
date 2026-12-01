@@ -1,0 +1,819 @@
+{
+  "date": "2026-12-02",
+  "weekday": "수",
+  "generatedAt": "2026-12-02T07:03:00+09:00",
+  "us": {
+    "subNote": "12/1(화) 뉴욕 정규장 마감 기준이에요. 반도체지수가 4.71% 뛰며 3대 지수가 사흘 연속 올랐어요",
+    "subNoteEm": "필라델피아 반도체 4.71% 급등·나스닥 1.31%↑",
+    "comment": "AI 트레이드가 되살아나며 <b style=\"color:var(--red);\">필라델피아 반도체 지수가 4.71% 급등해 9,883선</b>을 회복했어요. 엔비디아가 2.8%, AMD가 8.4%, 브로드컴이 5.4% 오르며 반도체 62종목 시총이 장중 5,000억달러 넘게 불어났어요. 다만 美 10년물이 11bp 올라 5.06%로 5% 선을 다시 넘고 달러인덱스도 104.4선으로 20개월 만의 최고 수준이라 금리·환율 부담은 커졌어요. 11월 ISM 제조업이 55.4로 예상을 웃돌아 12월 FOMC(KST 12/10 04:00) 인상 기대가 더 굳어진 모습이에요. 아시아 장에는 반도체 반등이 우호적으로, 금리와 강달러는 부담으로 동시에 작용할 수 있어요.",
+    "indices": [
+      {
+        "name": "S&P 500",
+        "tip": "정규장 종가",
+        "value": "7,404.20",
+        "change": "▲ 0.81%",
+        "dir": "up"
+      },
+      {
+        "name": "나스닥 종합",
+        "tip": "정규장 종가",
+        "value": "24,800.05",
+        "change": "▲ 1.31%",
+        "dir": "up"
+      },
+      {
+        "name": "다우존스",
+        "tip": "정규장 종가",
+        "value": "50,935.33",
+        "change": "▲ 0.22%",
+        "dir": "up"
+      },
+      {
+        "name": "필라델피아 반도체",
+        "tip": "SOX 지수 종가",
+        "value": "9,883.19",
+        "change": "▲ 4.71%",
+        "dir": "up"
+      }
+    ],
+    "indicators": [
+      {
+        "key": "VIX",
+        "value": "19.36 ▼",
+        "dir": "down"
+      },
+      {
+        "key": "美 10년물",
+        "value": "5.06% ▲",
+        "dir": "up"
+      },
+      {
+        "key": "달러인덱스",
+        "value": "104.42 ▲",
+        "dir": "up"
+      },
+      {
+        "key": "WTI 유가",
+        "value": "$86.41 ▲",
+        "dir": "up"
+      },
+      {
+        "key": "금",
+        "value": "$3,600.40 ▼",
+        "dir": "down"
+      },
+      {
+        "key": "비트코인",
+        "value": "$60,612 ▲",
+        "dir": "up"
+      }
+    ],
+    "sectorsUp": [
+      {
+        "name": "기술",
+        "change": "+1.92%"
+      },
+      {
+        "name": "에너지",
+        "change": "+1.89%"
+      },
+      {
+        "name": "커뮤니케이션",
+        "change": "+1.30%"
+      },
+      {
+        "name": "산업재",
+        "change": "+1.24%"
+      },
+      {
+        "name": "금융",
+        "change": "+0.48%"
+      }
+    ],
+    "sectorsDown": [
+      {
+        "name": "필수소비재",
+        "change": "−0.58%"
+      },
+      {
+        "name": "부동산",
+        "change": "−0.53%"
+      },
+      {
+        "name": "소재",
+        "change": "−0.24%"
+      },
+      {
+        "name": "헬스케어",
+        "change": "−0.23%"
+      },
+      {
+        "name": "유틸리티",
+        "change": "+0.12%"
+      }
+    ]
+  },
+  "world": {
+    "subNote": "美 AI·반도체 랠리가 이어지고 국내는 수출 신기록이 겹친 하루였어요. 금리와 유가는 위로 튀었어요",
+    "subNoteEm": "AI 랠리 + 수출 1216억달러, 금리 5% 복귀",
+    "global": [
+      {
+        "rank": "01",
+        "category": "증시",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "美 3대지수 상승…나스닥 1.31%↑",
+        "summary": "12/1 뉴욕 3대 지수가 모두 올라 사흘 연속 상승했어요.",
+        "source": "서울신문",
+        "sourceUrl": "https://www.seoul.co.kr/news/economy/securities/2026/12/02/20261202500005",
+        "note": "AI 반등은 아시아에 우호적"
+      },
+      {
+        "rank": "02",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "pos",
+        "title": "필라델피아 반도체 4.71% 급등",
+        "summary": "반도체지수가 9,883.19로 뛰며 AI 트레이드 복귀를 알렸어요.",
+        "source": "뉴스핌",
+        "sourceUrl": "https://www.newspim.com/news/view/20261202000022",
+        "note": "SOX 급등은 HBM 기대 신호예요"
+      },
+      {
+        "rank": "03",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "pos",
+        "title": "AI株 시총 5000억달러 늘었다",
+        "summary": "반도체 62종목 시총이 장중 5,000억달러 이상 불어났어요.",
+        "source": "뉴스1",
+        "sourceUrl": "https://www.news1.kr/world/international-economy/6372660",
+        "note": "엔비디아 2.8%·AMD 8.4% 상승"
+      },
+      {
+        "rank": "04",
+        "category": "통화정책",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "美 10년물 5.06%…11bp 급등",
+        "summary": "연준 12월 인상 기대가 커지며 금리가 5%를 다시 넘었어요.",
+        "source": "블록미디어",
+        "sourceUrl": "https://www.blockmedia.co.kr/archives/1172964",
+        "note": "금리 5%대는 성장주에 부담"
+      },
+      {
+        "rank": "05",
+        "category": "지정학",
+        "categoryStyle": "geo",
+        "sentiment": "neg",
+        "title": "호르무즈 유조선 3척 기뢰 피격",
+        "summary": "공급 차질 우려에 WTI가 4.87% 올라 86.41달러가 됐어요.",
+        "source": "뉴스핌",
+        "sourceUrl": "https://www.newspim.com/news/view/20261202000020",
+        "note": "유가 급등은 물가·운임 변수"
+      },
+      {
+        "rank": "06",
+        "category": "원자재",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "고금리·강달러에 금값 연중 최저",
+        "summary": "금리 인상 전망과 달러 강세가 금값을 연중 최저로 눌렀어요.",
+        "source": "한국경제",
+        "sourceUrl": "https://www.hankyung.com/article/2026120108621",
+        "note": "금 약세는 실질금리 상승 신호"
+      },
+      {
+        "rank": "07",
+        "category": "거시",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "美 11월 ISM 제조업 55.4",
+        "summary": "11개월 연속 확장했고 고용지수는 4년여 만에 최고였어요.",
+        "source": "서울경제",
+        "sourceUrl": "https://en.sedaily.com/world/2026/12/02/us-manufacturing-expands-for-11th-month-hiring-hits-4-year",
+        "note": "지표 호조는 인상 기대를 키워요"
+      },
+      {
+        "rank": "08",
+        "category": "통화정책",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "美 산타랠리 기대…복병은 금리",
+        "summary": "AI 랠리 기대 속에 금리 인상 가능성이 변수로 꼽혀요.",
+        "source": "이데일리",
+        "sourceUrl": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01777766645674256",
+        "note": "12월 변동성은 남아 있어요"
+      },
+      {
+        "rank": "09",
+        "category": "환율",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "달러인덱스 20개월 만에 최고",
+        "summary": "달러가 104.4선까지 올라 나흘 연속 강세를 이어갔어요.",
+        "source": "뉴스핌",
+        "sourceUrl": "https://www.newspim.com/news/view/20261201000019",
+        "note": "강달러는 외인 수급에 부담"
+      },
+      {
+        "rank": "10",
+        "category": "거시",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "中 11월 제조업 PMI 49.4",
+        "summary": "전월 49.3에서 올랐지만 두 달 연속 기준선 50을 밑돌았어요.",
+        "source": "파이낸셜뉴스",
+        "sourceUrl": "https://www.fnnews.com/news/202611301154558015",
+        "note": "中 부진은 수출주에 부담이에요"
+      },
+      {
+        "rank": "11",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "pos",
+        "title": "마이크론 6.2% 급등…687달러",
+        "summary": "HBM 수요 재평가 보고서에 12/17 실적 기대가 겹쳤어요.",
+        "source": "Investing.com",
+        "sourceUrl": "https://kr.investing.com/news/stock-market-news/article-93CH-2193311",
+        "note": "HBM 수요는 하이닉스와 연결"
+      },
+      {
+        "rank": "12",
+        "category": "가상자산",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "비트코인 6만달러 회복…4.47%↑",
+        "summary": "비트코인이 60,612달러로 오르고 이더리움도 1,687달러예요.",
+        "source": "토큰포스트",
+        "sourceUrl": "https://www.tokenpost.kr/news/briefing/447462",
+        "note": "위험선호 회복 신호로 볼 만해요"
+      }
+    ],
+    "domestic": [
+      {
+        "rank": "01",
+        "category": "증시",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "코스피 1.21% 올라 5284.58",
+        "summary": "외국인 매수에 나흘 연속 올랐지만 5300선은 못 지켰어요.",
+        "source": "파이낸셜뉴스",
+        "sourceUrl": "https://www.fnnews.com/news/202612011601362912",
+        "note": "나흘간 12.5% 급반등했어요"
+      },
+      {
+        "rank": "02",
+        "category": "수급",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "외국인 9331억원 순매수",
+        "summary": "삼성전자 5,933억·SK하이닉스 1,465억원에 매수가 몰렸어요.",
+        "source": "시사저널e",
+        "sourceUrl": "https://www.sisajournal-e.com/news/articleView.html?idxno=425460",
+        "note": "외인 수급은 반도체 집중이에요"
+      },
+      {
+        "rank": "03",
+        "category": "거시",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "11월 수출 1216억달러 역대 최대",
+        "summary": "반도체 비중이 처음 50%를 넘어 51.8%까지 올랐어요.",
+        "source": "파이낸셜뉴스",
+        "sourceUrl": "https://www.fnnews.com/news/202612011825587659",
+        "note": "반도체 쏠림이 더 뚜렷해졌어요"
+      },
+      {
+        "rank": "04",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "pos",
+        "title": "반도체 수출 629.8억달러 최대",
+        "summary": "전년보다 264.9% 늘며 단일 품목 최대 기록을 세웠어요.",
+        "source": "한국경제",
+        "sourceUrl": "https://www.hankyung.com/article/2026120126111",
+        "note": "수출 호조는 하이닉스에 우호적"
+      },
+      {
+        "rank": "05",
+        "category": "코스닥",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "코스닥 0.66% 내린 731.72",
+        "summary": "제약지수가 2.0% 빠지며 지수가 하락 전환했어요.",
+        "source": "아시아경제",
+        "sourceUrl": "https://view.asiae.co.kr/article/2026120115351739062",
+        "note": "코스닥은 바이오 약세에 밀렸어요"
+      },
+      {
+        "rank": "06",
+        "category": "환율",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "원·달러 1326.1원…1.3원 상승",
+        "summary": "전날 급락 뒤 저가 매수가 붙어 소폭 반등했어요.",
+        "source": "뉴스1",
+        "sourceUrl": "https://www.news1.kr/finance/market-exr/6372201",
+        "note": "환율 안정은 외인에 우호적"
+      },
+      {
+        "rank": "07",
+        "category": "금융",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "미래에셋생명 상한가…보험주 급등",
+        "summary": "증안펀드 출자 기대에 보험업종이 3.91% 올랐어요.",
+        "source": "아주경제",
+        "sourceUrl": "https://www.ajunews.com/view/20261201144447299",
+        "note": "저PBR 보험주에 수급이 붙었어요"
+      },
+      {
+        "rank": "08",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "pos",
+        "title": "삼전·하이닉스 0.8~1.9% 동반 상승",
+        "summary": "삼성전자 0.78%, SK하이닉스 1.86% 올라 나흘 연속 올랐어요.",
+        "source": "겟뉴스",
+        "sourceUrl": "https://www.getnews.co.kr/news/articleView.html?idxno=889097",
+        "note": "투톱 동반 상승은 지수에 힘"
+      },
+      {
+        "rank": "09",
+        "category": "바이오",
+        "categoryStyle": "tech",
+        "sentiment": "neg",
+        "title": "제약주 동반 하락…오스코텍 14%↓",
+        "summary": "젬백스는 상한가였지만 제약·바이오는 전반적으로 밀렸어요.",
+        "source": "메디코파마",
+        "sourceUrl": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70745",
+        "note": "바이오는 반등장에서 소외됐어요"
+      },
+      {
+        "rank": "10",
+        "category": "거시",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "오늘 11월 소비자물가 발표",
+        "summary": "11월 상승률은 2.7%로 전월보다 낮아질 전망이 나와요.",
+        "source": "비건뉴스",
+        "sourceUrl": "https://www.vegannews.co.kr/news/article.html?no=414119",
+        "note": "물가 둔화는 금리 부담 완화"
+      },
+      {
+        "rank": "11",
+        "category": "전망",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "야간선물 1.44% 상승…832.35",
+        "summary": "새벽 3시 40분 기준 주간 종가보다 11.85포인트 높았어요.",
+        "source": "톱스타뉴스",
+        "sourceUrl": "https://www.topstarnews.net/news/articleView.html?idxno=16291067",
+        "note": "야간선물 강세는 개장에 우호적"
+      },
+      {
+        "rank": "12",
+        "category": "전망",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "12월 산타랠리 기대…변수는 금리",
+        "summary": "나흘 반등에도 추세 전환으로 보긴 이르다는 신중론이 나와요.",
+        "source": "스페셜타임스",
+        "sourceUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=492492",
+        "note": "단기 급등 뒤 변동성은 남았어요"
+      }
+    ]
+  },
+  "kr": {
+    "subNote": "12/1(화) 마감 기준이에요. 외국인 9,331억원 순매수에 코스피가 나흘 연속 올랐어요",
+    "subNoteEm": "코스피 1.21% 상승·5,284선 마감",
+    "comment": "외국인이 코스피에서 9,331억원을 순매수하며 <b style=\"color:var(--red);\">코스피를 1.21% 끌어올려 5,284.58로 마감</b>했어요. 장중 5,300선을 넘었다가 상승폭을 일부 반납했고, 나흘간 누적 상승률은 12.5%예요. 11월 수출이 1,216억달러로 역대 최대를 기록하고 반도체 비중이 처음 50%를 넘은 점이 반도체 투톱을 받쳤어요. 다만 개인이 1조3,336억원, 기관이 4,579억원을 팔았고 코스닥은 제약·바이오 약세에 0.66% 내려 731.72로 밀렸어요. 야간선물이 1.44% 올라 분위기는 나쁘지 않지만, 美 금리 5%대 복귀는 부담이 될 수 있어요.",
+    "expectedRange": "코스피 0.0% ~ +1.5% 부근",
+    "indices": [
+      {
+        "name": "코스피",
+        "tip": "정규장 종가",
+        "value": "5,284.58",
+        "change": "▲ 1.21%",
+        "dir": "up"
+      },
+      {
+        "name": "코스닥",
+        "tip": "정규장 종가",
+        "value": "731.72",
+        "change": "▼ 0.66%",
+        "dir": "down"
+      }
+    ],
+    "flow": [
+      {
+        "key": "원/달러 환율",
+        "value": "1,326.1원 ▲",
+        "dir": "up"
+      },
+      {
+        "key": "야간 선물",
+        "value": "832.35 ▲ 1.44%",
+        "dir": "up"
+      }
+    ],
+    "supply": [
+      {
+        "who": "외국인",
+        "amount": "+9,331",
+        "dir": "buy"
+      },
+      {
+        "who": "기관",
+        "amount": "−4,579",
+        "dir": "sell"
+      },
+      {
+        "who": "개인",
+        "amount": "−13,336",
+        "dir": "sell"
+      }
+    ],
+    "sectorsUp": [
+      {
+        "theme": "보험",
+        "stockName": "삼성생명",
+        "stockChange": "+4.97%"
+      },
+      {
+        "theme": "IT 지주",
+        "stockName": "SK스퀘어",
+        "stockChange": "+4.55%"
+      },
+      {
+        "theme": "금융지주",
+        "stockName": "KB금융",
+        "stockChange": "+3.23%"
+      },
+      {
+        "theme": "전자부품",
+        "stockName": "삼성전기",
+        "stockChange": "+2.84%"
+      },
+      {
+        "theme": "반도체(메모리)",
+        "stockName": "SK하이닉스",
+        "stockChange": "+1.86%"
+      }
+    ],
+    "sectorsDown": [
+      {
+        "theme": "바이오 CDMO",
+        "stockName": "삼성바이오로직스",
+        "stockChange": "−2.99%"
+      },
+      {
+        "theme": "제약(코스닥)",
+        "stockName": "삼천당제약",
+        "stockChange": "−2.03%"
+      },
+      {
+        "theme": "양극재",
+        "stockName": "에코프로비엠",
+        "stockChange": "−1.89%"
+      },
+      {
+        "theme": "반도체 장비",
+        "stockName": "주성엔지니어링",
+        "stockChange": "−1.80%"
+      },
+      {
+        "theme": "바이오 신약",
+        "stockName": "알테오젠",
+        "stockChange": "−1.55%"
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "SK하이닉스",
+        "badge": "관심",
+        "badgeType": "up",
+        "desc": "126만원으로 1.86% 올라 장중 130만원도 찍었어요"
+      },
+      {
+        "name": "삼성전자",
+        "badge": "관심",
+        "badgeType": "up",
+        "desc": "19만3,200원으로 0.78% 오르고 외인이 5,933억원 담았어요"
+      },
+      {
+        "name": "미래에셋생명",
+        "badge": "급등",
+        "badgeType": "up",
+        "desc": "증안펀드 출자 기대에 상한가까지 올라갔어요"
+      },
+      {
+        "name": "삼성바이오로직스",
+        "badge": "주의",
+        "badgeType": "down",
+        "desc": "2.99% 내려 제약·바이오 소외가 이어졌어요"
+      }
+    ],
+    "health": [
+      {
+        "key": "투자자 예탁금",
+        "tip": "대기 자금",
+        "value": "86조1,538억원",
+        "subIcon": "▲",
+        "subDir": "up"
+      },
+      {
+        "key": "신용융자 잔고",
+        "tip": "빚투 잔고",
+        "value": "24조9,891억원",
+        "subIcon": "▼",
+        "subDir": "down"
+      }
+    ]
+  },
+  "calendar": {
+    "subNote": "오늘은 08:00 한국 11월 소비자물가와 22:15 美 ADP 민간고용이 핵심이에요",
+    "subNoteEm": "08:00 한국 11월 소비자물가 발표",
+    "riskSentiment": "위험선호 우위",
+    "domestic": {
+      "timed": [
+        {
+          "time": "08:00",
+          "event": "한국 11월 소비자물가 동향 발표 (국가데이터처)",
+          "important": true
+        }
+      ],
+      "untimed": [
+        {
+          "event": "한국은행 잠재성장률 추정치 발표",
+          "when": "장중"
+        }
+      ]
+    },
+    "global": {
+      "timed": [
+        {
+          "time": "22:15",
+          "event": "美 11월 ADP 민간고용 발표",
+          "important": true
+        }
+      ],
+      "untimed": [
+        {
+          "event": "AWS re:Invent 2026 진행 (~12/4, 라스베이거스)",
+          "when": "미정"
+        }
+      ]
+    },
+    "theme": "반도체 수출 신기록과 美 AI 랠리가 겹쳐 분위기는 우호적이에요. 다만 08:00 소비자물가와 밤 ADP 고용이 금리 기대를 다시 흔들 수 있어서, 반도체 쏠림이 이어질지 지켜볼 만해요.",
+    "checks": [
+      "08:00 11월 소비자물가 — 상승률이 전망치 2.7%를 밑도는지 보세요",
+      "외국인 순매수가 닷새째 이어지는지 확인해 보세요",
+      "美 10년물 5.06%가 더 오르면 성장주에 부담이 될 수 있어요",
+      "22:15 美 ADP 고용이 12/4 고용보고서 눈높이를 바꿀 수 있어요"
+    ]
+  },
+  "calendarWeek": {
+    "start": "2026-11-29",
+    "end": "2026-12-05",
+    "days": [
+      {
+        "date": "2026-11-29",
+        "weekday": "일",
+        "items": []
+      },
+      {
+        "date": "2026-11-30",
+        "weekday": "월",
+        "items": [
+          {
+            "region": "global",
+            "time": null,
+            "event": "AWS re:Invent 2026 개막 (~12/4, 라스베이거스)",
+            "important": true,
+            "category": "conference"
+          },
+          {
+            "region": "global",
+            "time": "10:30",
+            "event": "中 11월 제조업 PMI 발표 (49.4)",
+            "important": false,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-01",
+        "weekday": "화",
+        "items": [
+          {
+            "region": "domestic",
+            "time": "09:00",
+            "event": "한국 11월 수출입동향 발표 (1,216억달러)",
+            "important": true,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-02",
+        "weekday": "수",
+        "items": [
+          {
+            "region": "global",
+            "time": "00:00",
+            "event": "美 11월 ISM 제조업 지수 발표 (55.4)",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "domestic",
+            "time": "08:00",
+            "event": "한국 11월 소비자물가 동향 발표 (국가데이터처)",
+            "important": true,
+            "category": "macro"
+          },
+          {
+            "region": "domestic",
+            "time": null,
+            "event": "한국은행 잠재성장률 추정치 발표",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "time": "22:15",
+            "event": "美 11월 ADP 민간고용 발표",
+            "important": true,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "time": null,
+            "event": "AWS re:Invent 2026 진행 (~12/4, 라스베이거스)",
+            "important": false,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "weekday": "목",
+        "items": [
+          {
+            "region": "global",
+            "time": "22:30",
+            "event": "美 주간 신규 실업수당 청구건수",
+            "important": false,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "weekday": "금",
+        "items": [
+          {
+            "region": "global",
+            "time": "22:30",
+            "event": "美 11월 고용보고서 (비농업·실업률)",
+            "important": true,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "time": null,
+            "event": "美 11월 ISM 서비스업 PMI 발표",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "time": null,
+            "event": "AWS re:Invent 2026 폐막",
+            "important": false,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-05",
+        "weekday": "토",
+        "items": []
+      }
+    ]
+  },
+  "calendarMonth": {
+    "year": 2026,
+    "month": 12,
+    "days": [
+      {
+        "date": "2026-12-01",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "한국 11월 수출입동향 발표",
+            "important": true,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "AWS re:Invent 2026 CEO 키노트",
+            "important": false,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-02",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "한국 11월 소비자물가 동향 발표",
+            "important": true,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "美 11월 ADP 민간고용 발표",
+            "important": true,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 주간 신규 실업수당 청구건수",
+            "important": false,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 11월 고용보고서 (비농업·실업률)",
+            "important": true,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "AWS re:Invent 2026 폐막",
+            "important": false,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "items": [
+          {
+            "region": "global",
+            "event": "NeurIPS 2026 개막 (~12/13)",
+            "important": false,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 12월 FOMC 금리 결정 (KST 04:00)",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "items": [
+          {
+            "region": "global",
+            "event": "마이크론 실적 발표 (美 12/17 장 마감 후)",
+            "important": true,
+            "category": "earnings"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 증시 크리스마스 휴장",
+            "important": false,
+            "category": "holiday"
+          }
+        ]
+      }
+    ]
+  }
+}
