@@ -5948,7 +5948,39 @@
       "push": {
         "branch": "claude/adoring-fermi-2fz7aa"
       }
+    },
+    {
+      "date": "2026-12-04",
+      "time": "07:03",
+      "model": "claude-opus-4.8",
+      "status": "success",
+      "duration_seconds": 930,
+      "tokens_estimated": 305000,
+      "response_size_kb": 30.3,
+      "tool_calls": {
+        "WebFetch": 8,
+        "WebSearch": 48,
+        "Read": 0,
+        "Write": 0,
+        "Bash": 16
+      },
+      "news_count": {
+        "global": 12,
+        "domestic": 12
+      },
+      "source_url_coverage": "24/24",
+      "sources_attempted": {
+        "Stooq (curl multi-symbol CSV)": "fail:empty proxy-block",
+        "WebFetch (seoul/mtn/newspim/yahoo/kr.investing/fool/stocktitan)": "fail:0/8 dns-blocked",
+        "local repo (context+schema+guides 5종+whitelist 3종+전일 briefing)": "11/11",
+        "WebSearch": "46/48 (marketwatch·einfomax 도메인 차단 2건)",
+        "CI validator (validate-briefing.mjs)": "pass:HARD-0"
+      },
+      "masking_used": [],
+      "push": {
+        "branch": "claude/adoring-fermi-i7l3h7"
+      }
     }
   ],
-  "updatedAt": "2026-12-03T07:03:00+09:00"
+  "updatedAt": "2026-12-04T07:03:00+09:00"
 }
