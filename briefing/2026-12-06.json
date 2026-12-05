@@ -1,0 +1,905 @@
+{
+  "date": "2026-12-06",
+  "weekday": "일",
+  "generatedAt": "2026-12-06T07:17:00+09:00",
+  "us": {
+    "subNote": "美 증시는 주말 휴장이라 12/4(금) 마감값 기준이에요. 오픈AI 매출 정체 보도에 AI·반도체가 한꺼번에 밀렸어요",
+    "subNoteEm": "엔비디아 10-Q 제출 지연·필라델피아 반도체 6.40% 급락",
+    "comment": "12/4(금) 뉴욕장은 오픈AI의 4분기 내부 매출 목표 미달 보도에 AI 밸류체인이 동반 조정받았어요. 엔비디아가 <b>-7.81%</b>, 브로드컴 -7.82%, AMD -8.01%, ARM -10.15%로 반도체가 낙폭을 주도했고 필라델피아 반도체 지수는 <b>6.40%</b> 빠져 하루 만에 10,000선을 내줬어요. 장 마감 뒤에는 엔비디아가 내부통제 취약점을 이유로 10-Q 제출을 미루고 과거 감사 의견도 더는 신뢰할 수 없다고 밝혀 부담이 더해졌어요. 11월 고용이 6천명 감소로 나왔는데도 12월 FOMC 25bp 인상 확률은 90%대를 유지했고, 금리 부담과 AI 회의론이 같이 얹힌 모습이에요. 반면 헬스케어·부동산·필수소비재 같은 방어 섹터로는 자금이 들어왔고 금도 3,790달러대로 올라섰어요. 비트코인은 양자 보안 우려와 대규모 청산이 겹쳐 4만2천달러선까지 밀렸어요. 아시아 장에도 반도체 중심 변동성이 이어질 수 있으니 월요일 개장 전 美 지수선물 흐름을 같이 보시면 가늠이 돼요. 투자 판단은 본인 책임이에요",
+    "indices": [
+      {
+        "name": "S&P 500",
+        "tip": "정규장 종가",
+        "value": "7,297.07",
+        "change": "▼ 1.47%",
+        "dir": "down"
+      },
+      {
+        "name": "나스닥 종합",
+        "tip": "정규장 종가",
+        "value": "24,186.78",
+        "change": "▼ 2.37%",
+        "dir": "down"
+      },
+      {
+        "name": "다우존스",
+        "tip": "정규장 종가",
+        "value": "50,760.79",
+        "change": "▼ 0.77%",
+        "dir": "down"
+      },
+      {
+        "name": "필라델피아 반도체",
+        "tip": "SOX 지수 종가",
+        "value": "9,362.48",
+        "change": "▼ 6.40%",
+        "dir": "down"
+      }
+    ],
+    "indicators": [
+      {
+        "key": "VIX",
+        "value": "21.67 ▲",
+        "dir": "up"
+      },
+      {
+        "key": "美 10년물",
+        "value": "5.02% ▼",
+        "dir": "down"
+      },
+      {
+        "key": "달러인덱스",
+        "value": "104.87 ▼",
+        "dir": "down"
+      },
+      {
+        "key": "WTI 유가",
+        "value": "$83.07 ▼",
+        "dir": "down"
+      },
+      {
+        "key": "금",
+        "value": "$3,793.40 ▲",
+        "dir": "up"
+      },
+      {
+        "key": "비트코인",
+        "value": "$43,476 ▼",
+        "dir": "down"
+      }
+    ],
+    "sectorsUp": [
+      {
+        "name": "헬스케어",
+        "change": "+1.57%"
+      },
+      {
+        "name": "부동산",
+        "change": "+1.08%"
+      },
+      {
+        "name": "필수소비재",
+        "change": "+1.00%"
+      },
+      {
+        "name": "소재",
+        "change": "+0.71%"
+      },
+      {
+        "name": "에너지",
+        "change": "+0.11%"
+      }
+    ],
+    "sectorsDown": [
+      {
+        "name": "기술",
+        "change": "−3.74%"
+      },
+      {
+        "name": "산업재",
+        "change": "−0.96%"
+      },
+      {
+        "name": "임의소비재",
+        "change": "−0.68%"
+      },
+      {
+        "name": "커뮤니케이션",
+        "change": "−0.55%"
+      },
+      {
+        "name": "유틸리티",
+        "change": "−0.54%"
+      }
+    ]
+  },
+  "world": {
+    "subNote": "12/4(금) 美·韓 모두 오픈AI 매출 정체 보도 한 방에 흔들렸어요. 반도체가 낙폭을 주도했고 보안·방어주로 자금이 피했어요",
+    "subNoteEm": "AI 수익성 의심 재점화 · 보안주로 피신",
+    "global": [
+      {
+        "rank": "01",
+        "category": "AI",
+        "categoryStyle": "tech",
+        "sentiment": "neg",
+        "title": "오픈AI 매출 내부 목표 20% 하회",
+        "summary": "11월 연환산 매출이 500억달러로 4분기 내부 목표를 밑돌았다고 전해졌어요",
+        "source": "CNBC",
+        "sourceUrl": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+        "note": "AI 투자 사이클 재평가 신호"
+      },
+      {
+        "rank": "02",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "neg",
+        "title": "엔비디아 분기보고서 제출 지연",
+        "summary": "내부통제 취약점을 찾아 10-Q를 미루고 과거 감사 의견도 거뒀어요",
+        "source": "CNBC",
+        "sourceUrl": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+        "note": "반도체 밸류체인 심리 위축"
+      },
+      {
+        "rank": "03",
+        "category": "거시",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "美 11월 고용 6천명 감소",
+        "summary": "9만명 증가 예상과 달리 줄었고 실업률은 4.0%로 내려갔어요",
+        "source": "CNBC",
+        "sourceUrl": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+        "note": "12/10 FOMC 셈법이 복잡해져요"
+      },
+      {
+        "rank": "04",
+        "category": "통화정책",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "약한 고용에도 12월 인상 전망 유지",
+        "summary": "25bp 인상이 사실상 반영됐고 2027년 추가 인상은 2회로 줄었어요",
+        "source": "Investing.com",
+        "sourceUrl": "https://www.investing.com/news/economic-indicators/instant-view-soft-november-jobs-report-complicates-fed-math-5067510",
+        "note": "환율·외국인 수급에 직결돼요"
+      },
+      {
+        "rank": "05",
+        "category": "가상자산",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "비트코인 2024년 1월 이후 최저",
+        "summary": "양자 보안 우려에 36억달러 청산이 겹쳐 4만2천달러 아래로 밀렸어요",
+        "source": "Investing.com",
+        "sourceUrl": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
+        "note": "위험자산 심리 위축 신호예요"
+      },
+      {
+        "rank": "06",
+        "category": "보안",
+        "categoryStyle": "tech",
+        "sentiment": "pos",
+        "title": "NSA 경고에 사이버보안주 13%대 급등",
+        "summary": "팔로알토·크라우드스트라이크가 13~14% 올라 시총이 크게 늘었어요",
+        "source": "Yahoo Finance",
+        "sourceUrl": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html",
+        "note": "국내 양자보안 테마로 번졌어요"
+      },
+      {
+        "rank": "07",
+        "category": "거시",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "OECD, AI 매도세 성장 위협 경고",
+        "summary": "AI 투자 수익이 기대에 못 미치면 성장을 누를 수 있다고 봤어요",
+        "source": "CNBC",
+        "sourceUrl": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+        "note": "수출 비중 큰 국장에 부담"
+      },
+      {
+        "rank": "08",
+        "category": "원자재",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "금, 2주 연속 주간 상승 흐름",
+        "summary": "약한 고용에 고금리 장기화 우려가 누그러지며 매수가 들어왔어요",
+        "source": "CNBC",
+        "sourceUrl": "https://www.cnbc.com/2026/12/04/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data.html",
+        "note": "안전자산 선호가 살아났어요"
+      },
+      {
+        "rank": "09",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "neu",
+        "title": "브로드컴 4분기 실적 12/10 공개",
+        "summary": "매출 348억달러·AI 반도체 217억달러 가이던스에 관심이 커요",
+        "source": "Yahoo Finance",
+        "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/broadcom-earnings-preview-repeat-nvidia-171000371.html",
+        "note": "HBM·ASIC 수요 가늠자예요"
+      },
+      {
+        "rank": "10",
+        "category": "통화정책",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "BOJ 총재, 12월 인상 가능성 시사",
+        "summary": "17~18일 회의에서 1.25%를 1.5%로 올릴 수 있다는 전망이 우세해요",
+        "source": "Nikkei",
+        "sourceUrl": "https://asia.nikkei.com/economy/bank-of-japan/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
+        "note": "엔 강세는 韓 수출주에 숨통"
+      },
+      {
+        "rank": "11",
+        "category": "중국",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "PBOC, 증분 부양 문구 보고서서 삭제",
+        "summary": "추가 정책 약속을 빼면서 12월 중앙경제공작회의로 눈이 쏠렸어요",
+        "source": "SCMP",
+        "sourceUrl": "https://www.scmp.com/economy/china-economy/article/3374160/china-signals-focus-shift-policy-delivery-pboc-drops-stimulus-language",
+        "note": "中 경기는 소재·화학에 영향"
+      },
+      {
+        "rank": "12",
+        "category": "증시",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "다우 0.78% 내리며 약세 마감",
+        "summary": "S&P 1.47%·나스닥 2.37% 밀려 주간 상승분을 대부분 반납했어요",
+        "source": "Investing.com",
+        "sourceUrl": "https://investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-078-5068080",
+        "note": "아시아 장에 부담 작용 가능"
+      }
+    ],
+    "domestic": [
+      {
+        "rank": "01",
+        "category": "증시",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "코스피 5.01% 급락 5,241 마감",
+        "summary": "276.72p 내려 6거래일 상승세가 꺾이고 매도 사이드카도 발동됐어요",
+        "source": "파이낸셜뉴스",
+        "sourceUrl": "https://www.fnnews.com/news/202612050819053588",
+        "note": "오픈AI 쇼크가 그대로 전해져요"
+      },
+      {
+        "rank": "02",
+        "category": "시장전망",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "다음 주 코스피 5,000~5,900 전망",
+        "summary": "FOMC와 선물·옵션 동시만기가 겹치는 10일이 분수령으로 꼽혀요",
+        "source": "이투데이",
+        "sourceUrl": "https://www.etoday.co.kr/news/view/2657141",
+        "note": "변동성 구간 대비가 필요해요"
+      },
+      {
+        "rank": "03",
+        "category": "환율",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "원/달러 1,322.7원으로 마감",
+        "summary": "장중 1,314원대까지 내렸다가 코스피 급락에 되돌려 1.4원 올랐어요",
+        "source": "뉴스1",
+        "sourceUrl": "https://www.news1.kr/finance/market-exr/6376625",
+        "note": "외국인 환차손 부담 변수예요"
+      },
+      {
+        "rank": "04",
+        "category": "수급",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "투자자 예탁금 90조원 회복",
+        "summary": "대기 자금은 90조원대를 지켰고 신용융자는 25조원을 밑돌고 있어요",
+        "source": "한국경제",
+        "sourceUrl": "https://www.hankyung.com/article/2026120251357",
+        "note": "빚투 축소는 체력 개선 신호"
+      },
+      {
+        "rank": "05",
+        "category": "보안",
+        "categoryStyle": "tech",
+        "sentiment": "pos",
+        "title": "양자내성암호 전환 권고에 관련주 급등",
+        "summary": "라닉스가 상한가로 뛰며 양자난수생성 기술 보유주가 주목받았어요",
+        "source": "뉴스핌",
+        "sourceUrl": "https://www.newspim.com/news/view/20261204000239",
+        "note": "테마 과열 되돌림도 살펴봐요"
+      },
+      {
+        "rank": "06",
+        "category": "로봇",
+        "categoryStyle": "tech",
+        "sentiment": "neg",
+        "title": "로봇주 급락, 레인보우로보틱스 14% 하락",
+        "summary": "한 달간 72% 오른 뒤 AI 악재와 차익실현이 겹쳐 되돌림이 나왔어요",
+        "source": "서울경제",
+        "sourceUrl": "https://m.sedaily.com/article/20122845",
+        "note": "급등 테마 변동성이 커요"
+      },
+      {
+        "rank": "07",
+        "category": "수급",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "외국인 5거래일 6.8조 순매수 뒤 전환",
+        "summary": "증안펀드 기대에 사들이다 4일엔 9,579억원 순매도로 돌아섰어요",
+        "source": "파이낸셜뉴스",
+        "sourceUrl": "https://www.fnnews.com/news/202612020700521932",
+        "note": "수급 복귀 여부가 관건이에요"
+      },
+      {
+        "rank": "08",
+        "category": "조선·방산",
+        "categoryStyle": "tech",
+        "sentiment": "pos",
+        "title": "HD현대중공업 상선·엔진 수주 목표 초과",
+        "summary": "10월까지 연간 달성률 97.4%로 가스선 중심 수주가 이어졌어요",
+        "source": "파이낸셜뉴스",
+        "sourceUrl": "https://www.fnnews.com/news/202612040908574397",
+        "note": "AI 변동성 피난처로 거론돼요"
+      },
+      {
+        "rank": "09",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "pos",
+        "title": "11월 반도체 수출 630억달러 역대 최대",
+        "summary": "264.9% 늘며 전체 수출의 절반을 처음 넘어섰어요",
+        "source": "ZDNet Korea",
+        "sourceUrl": "https://zdnet.co.kr/view/?no=20261201113151",
+        "note": "HBM 단가가 버팀목이에요"
+      },
+      {
+        "rank": "10",
+        "category": "증시제도",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "금융당국, 공매도 전면금지에는 신중",
+        "summary": "불법 공매도 단속과 이상거래 감시 강화에 무게를 두고 있어요",
+        "source": "이투데이",
+        "sourceUrl": "https://www.etoday.co.kr/news/view/2654273",
+        "note": "MSCI 선진국 편입과 얽혀요"
+      },
+      {
+        "rank": "11",
+        "category": "코스닥",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "코스닥 5.92% 급락 711.39 마감",
+        "summary": "기관이 4,328억원 순매도하며 로봇·반도체·이차전지가 약했어요",
+        "source": "서울신문",
+        "sourceUrl": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500202",
+        "note": "중소형주 낙폭이 더 컸어요"
+      },
+      {
+        "rank": "12",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "neg",
+        "title": "삼성전자·SK하이닉스 6%대 동반 하락",
+        "summary": "두 종목 합산 공매도 거래대금이 5,017억원으로 늘었어요",
+        "source": "탑스타뉴스",
+        "sourceUrl": "https://www.topstarnews.net/news/articleView.html?idxno=16293353",
+        "note": "시총 1·2위 낙폭이 지수 좌우"
+      }
+    ]
+  },
+  "kr": {
+    "subNote": "오늘은 일요일이라 국내 증시가 휴장이고 12/4(금) 마감 기준이에요. 외국인 9,579억 순매도에 6거래일 상승세가 꺾였어요",
+    "subNoteEm": "코스피 5.01% 급락 · 양대 시장 매도 사이드카",
+    "comment": "12/4(금) 코스피는 오전에 美 반도체 반등을 따라 5,600선 위까지 올랐다가, 정오 무렵 오픈AI 매출 정체 보도가 전해지며 오후에 상승분을 전부 반납하고 <b>5,241.55</b>(−5.01%)로 마쳤어요. 유가증권시장에서 외국인이 9,579억원, 개인이 4,442억원을 순매도했고 기관만 4,633억원을 받았어요. 코스닥은 기관 4,328억원 순매도에 <b>5.92%</b> 밀려 로봇주(레인보우로보틱스 −14.09%)와 반도체·이차전지가 함께 약했어요. 반대로 美 NSA의 양자내성암호 전환 권고를 타고 라닉스·한국정보인증·파인텍 같은 양자보안주는 상한가로 마감했는데, 테마 수급이 몰린 구간이라 되돌림 위험도 같이 보셔야 해요. 11월 수출이 1,216억달러로 역대 최대를 찍고 반도체 비중이 처음 50%를 넘은 만큼 실적 체력 자체는 버티고 있어요. 투자자 예탁금은 90조원대를 지키고 신용융자는 25조원을 밑돌아 빚투 부담은 줄어든 모습이에요. 다음 주 10일에 FOMC 결과와 선물·옵션 동시만기가 겹치니 수급 변동성에 주목할 수 있어요. 투자 판단은 본인 책임이에요",
+    "expectedRange": "주말 휴장 · 다음 주 5,000~5,900 전망이에요",
+    "indices": [
+      {
+        "name": "코스피",
+        "tip": "정규장 종가",
+        "value": "5,241.55",
+        "change": "▼ 5.01%",
+        "dir": "down"
+      },
+      {
+        "name": "코스닥",
+        "tip": "정규장 종가",
+        "value": "711.39",
+        "change": "▼ 5.92%",
+        "dir": "down"
+      }
+    ],
+    "flow": [
+      {
+        "key": "원/달러 환율",
+        "value": "1,322.7원 ▲",
+        "dir": "up"
+      },
+      {
+        "key": "코스피200 지수",
+        "value": "812.65 (▼5.26%)",
+        "dir": "down"
+      }
+    ],
+    "supply": [
+      {
+        "who": "외국인",
+        "amount": "−9,579",
+        "dir": "sell"
+      },
+      {
+        "who": "기관",
+        "amount": "+4,633",
+        "dir": "buy"
+      },
+      {
+        "who": "개인",
+        "amount": "−4,442",
+        "dir": "sell"
+      }
+    ],
+    "sectorsUp": [
+      {
+        "theme": "양자보안",
+        "stockName": "라닉스",
+        "stockChange": "+29.99%"
+      },
+      {
+        "theme": "전자인증",
+        "stockName": "한국정보인증",
+        "stockChange": "+29.94%"
+      },
+      {
+        "theme": "보안 테마",
+        "stockName": "파인텍",
+        "stockChange": "+29.98%"
+      },
+      {
+        "theme": "네트워크 보안",
+        "stockName": "엑스게이트",
+        "stockChange": "+22.63%"
+      },
+      {
+        "theme": "바이오 CDMO",
+        "stockName": "삼성바이오로직스",
+        "stockChange": "+0.46%"
+      }
+    ],
+    "sectorsDown": [
+      {
+        "theme": "로봇",
+        "stockName": "레인보우로보틱스",
+        "stockChange": "−14.09%"
+      },
+      {
+        "theme": "로봇 부품",
+        "stockName": "로보티즈",
+        "stockChange": "−11.94%"
+      },
+      {
+        "theme": "전자부품",
+        "stockName": "삼성전기",
+        "stockChange": "−8.96%"
+      },
+      {
+        "theme": "반도체",
+        "stockName": "SK하이닉스",
+        "stockChange": "−6.28%"
+      },
+      {
+        "theme": "IT 대형주",
+        "stockName": "삼성전자",
+        "stockChange": "−6.07%"
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "SK하이닉스",
+        "badge": "주의",
+        "badgeType": "down",
+        "desc": "125만3,000원으로 6.28% 내렸어요. HBM 수요 논쟁이 이어지는 동안 변동성이 커질 수 있어요"
+      },
+      {
+        "name": "삼성전자",
+        "badge": "주의",
+        "badgeType": "down",
+        "desc": "18만8,800원으로 6.07% 내렸어요. 11월 반도체 수출 호조와 AI 회의론이 맞붙는 구간이에요"
+      },
+      {
+        "name": "브로드컴 실적",
+        "badge": "관심",
+        "badgeType": "default",
+        "desc": "10일 새벽 실적이 나와요. AI 반도체 가이던스가 국내 HBM 기대치를 다시 가늠해 줄 수 있어요"
+      },
+      {
+        "name": "양자보안 테마",
+        "badge": "과열",
+        "badgeType": "up",
+        "desc": "라닉스·파인텍이 상한가로 마쳤어요. 공시 없는 테마 수급이라 되돌림 가능성도 함께 봐야 해요"
+      }
+    ],
+    "health": [
+      {
+        "key": "투자자 예탁금",
+        "tip": "대기 자금",
+        "value": "90조4,695억원",
+        "subIcon": "▼",
+        "subDir": "down"
+      },
+      {
+        "key": "신용융자 잔고",
+        "tip": "빚투 잔고",
+        "value": "24조5,675억원",
+        "subIcon": "▲",
+        "subDir": "up"
+      }
+    ]
+  },
+  "calendar": {
+    "subNote": "오늘은 일요일이라 美·韓 모두 휴장이고 국내 발표 일정도 없어요. 해외에서는 NeurIPS 2026이 시드니에서 막을 올려요",
+    "subNoteEm": "주말 휴장 · 분수령은 12/10 FOMC·동시만기",
+    "riskSentiment": "위험회피",
+    "domestic": {
+      "timed": [],
+      "untimed": []
+    },
+    "global": {
+      "timed": [],
+      "untimed": [
+        {
+          "event": "NeurIPS 2026 개막 (시드니)",
+          "when": "현지 개막일"
+        }
+      ]
+    },
+    "theme": "AI 수익성 의심이 다시 불붙은 주말이에요. 반도체 비중이 큰 국장은 월요일 개장 전 美 지수선물 방향을 같이 보면 가늠이 되고, 이번 주는 10일 FOMC·동시만기 한 날에 재료가 몰려 있어요. 주말엔 포지션 점검만 해두시는 것도 방법이에요",
+    "checks": [
+      "12/10 FOMC 결과(04:00 KST)와 점도표 — 25bp 인상 전망이 90%대예요",
+      "같은 날 브로드컴 실적(07:00 KST) — AI 반도체 가이던스를 확인해 보세요",
+      "12/10 美 11월 CPI(22:30 KST) — 금리 경로를 다시 흔들 변수예요",
+      "같은 날 국내 선물·옵션 동시만기와 KRICS 정기변경 — 프로그램 수급이 요동칠 수 있어요",
+      "외국인 수급 복귀 여부 — 삼성전자·SK하이닉스 순매도가 이어지는지 살펴보세요"
+    ]
+  },
+  "calendarWeek": {
+    "start": "2026-12-06",
+    "end": "2026-12-12",
+    "days": [
+      {
+        "date": "2026-12-06",
+        "weekday": "일",
+        "items": [
+          {
+            "region": "global",
+            "time": null,
+            "event": "NeurIPS 2026 개막 (시드니)",
+            "important": false,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "weekday": "월",
+        "items": []
+      },
+      {
+        "date": "2026-12-08",
+        "weekday": "화",
+        "items": [
+          {
+            "region": "global",
+            "time": null,
+            "event": "美 FOMC 개막 (현지 8~9일)",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "weekday": "수",
+        "items": []
+      },
+      {
+        "date": "2026-12-10",
+        "weekday": "목",
+        "items": [
+          {
+            "region": "global",
+            "time": "04:00",
+            "event": "美 FOMC 금리 결정·점도표",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "time": "04:30",
+            "event": "파월 의장 기자회견",
+            "important": false,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "time": "07:00",
+            "event": "브로드컴(AVGO) 4분기 실적",
+            "important": true,
+            "category": "earnings"
+          },
+          {
+            "region": "domestic",
+            "time": null,
+            "event": "韓 선물·옵션 동시만기(네 마녀의 날)",
+            "important": true,
+            "category": "market"
+          },
+          {
+            "region": "domestic",
+            "time": null,
+            "event": "KRX 산업분류(KRICS) 정기변경 리밸런싱",
+            "important": false,
+            "category": "market"
+          },
+          {
+            "region": "global",
+            "time": "22:30",
+            "event": "美 11월 CPI",
+            "important": true,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "weekday": "금",
+        "items": []
+      },
+      {
+        "date": "2026-12-12",
+        "weekday": "토",
+        "items": [
+          {
+            "region": "global",
+            "time": null,
+            "event": "NeurIPS 2026 폐막 (시드니)",
+            "important": false,
+            "category": "conference"
+          }
+        ]
+      }
+    ]
+  },
+  "calendarMonth": {
+    "year": 2026,
+    "month": 12,
+    "days": [
+      {
+        "date": "2026-12-01",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "韓 11월 수출입 동향 발표",
+            "important": true,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "AWS re:Invent CEO 키노트",
+            "important": true,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "items": [
+          {
+            "region": "global",
+            "event": "엔비디아 CEO 美 상원 은행위 청문회",
+            "important": true,
+            "category": "industry"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 11월 고용보고서",
+            "important": true,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "AWS re:Invent 2026 폐막",
+            "important": false,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "items": [
+          {
+            "region": "global",
+            "event": "NeurIPS 2026 개막 (시드니)",
+            "important": false,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 FOMC 개막 (8~9일)",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 FOMC 금리 결정·점도표 (04:00 KST)",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "브로드컴(AVGO) 4분기 실적",
+            "important": true,
+            "category": "earnings"
+          },
+          {
+            "region": "global",
+            "event": "美 11월 CPI (22:30 KST)",
+            "important": true,
+            "category": "macro"
+          },
+          {
+            "region": "domestic",
+            "event": "韓 선물·옵션 동시만기",
+            "important": true,
+            "category": "market"
+          },
+          {
+            "region": "domestic",
+            "event": "KRX 산업분류(KRICS) 정기변경",
+            "important": false,
+            "category": "market"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-12",
+        "items": [
+          {
+            "region": "global",
+            "event": "NeurIPS 2026 폐막 (시드니)",
+            "important": false,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 11월 PPI (22:30 KST)",
+            "important": false,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-16",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 11월 소매판매",
+            "important": false,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "items": [
+          {
+            "region": "global",
+            "event": "마이크론(MU) 1분기 실적",
+            "important": true,
+            "category": "earnings"
+          },
+          {
+            "region": "global",
+            "event": "日 BOJ 금정위 개막 (17~18일)",
+            "important": false,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "items": [
+          {
+            "region": "global",
+            "event": "日 BOJ 금리 결정",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "美 쿼드러플 위칭(분기 동시만기)",
+            "important": false,
+            "category": "market"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 11월 PCE·3분기 GDP 확정",
+            "important": false,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 증시 크리스마스 휴장",
+            "important": false,
+            "category": "holiday"
+          },
+          {
+            "region": "domestic",
+            "event": "韓 증시 성탄절 휴장",
+            "important": false,
+            "category": "holiday"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-29",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "韓 배당락일",
+            "important": false,
+            "category": "market"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "韓 증시 2026년 폐장일",
+            "important": true,
+            "category": "market"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-31",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "韓 증시 연말 휴장",
+            "important": false,
+            "category": "holiday"
+          }
+        ]
+      }
+    ]
+  }
+}
