@@ -6108,7 +6108,40 @@
       "push": {
         "branch": "claude/adoring-fermi-aumvoz"
       }
+    },
+    {
+      "date": "2026-12-10",
+      "time": "07:03",
+      "model": "claude-opus-4.8",
+      "status": "success",
+      "duration_seconds": 1144,
+      "tokens_estimated": 425000,
+      "response_size_kb": 24.5,
+      "tool_calls": {
+        "WebFetch": 8,
+        "WebSearch": 48,
+        "Read": 0,
+        "Write": 0,
+        "Bash": 22
+      },
+      "news_count": {
+        "global": 12,
+        "domestic": 12
+      },
+      "source_url_coverage": "24/24",
+      "sources_attempted": {
+        "local repo (context+schema+guides 5종+whitelist 3종)": "10/10",
+        "WebFetch (raw.githubusercontent)": "2/2",
+        "WebFetch (yahoo/stooq/google/kr.investing/tradingeconomics/cnbc)": "fail:0/6 dns-blocked(ENOTFOUND)",
+        "curl (stooq/yahoo-api/stockanalysis)": "fail:0/12 proxy-403(network policy)",
+        "WebSearch": "48/48",
+        "sanity script (schema+KST 5룰·sourceUrl 5룰·캘린더 10룰·페르소나 4종)": "pass:ERR-0/WARN-0"
+      },
+      "masking_used": [],
+      "push": {
+        "branch": "claude/adoring-fermi-0ze4iq"
+      }
     }
   ],
-  "updatedAt": "2026-12-09T07:16:00+09:00"
+  "updatedAt": "2026-12-10T07:03:00+09:00"
 }
