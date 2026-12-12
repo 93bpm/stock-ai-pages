@@ -6206,7 +6206,40 @@
       "push": {
         "branch": "claude/adoring-fermi-82urbh"
       }
+    },
+    {
+      "date": "2026-12-13",
+      "time": "07:03",
+      "model": "claude-opus-4.8",
+      "status": "success",
+      "duration_seconds": 621,
+      "tokens_estimated": 430000,
+      "response_size_kb": 31.3,
+      "tool_calls": {
+        "WebFetch": 4,
+        "WebSearch": 58,
+        "Read": 0,
+        "Write": 0,
+        "Bash": 18
+      },
+      "news_count": {
+        "global": 12,
+        "domestic": 12
+      },
+      "source_url_coverage": "24/24",
+      "sources_attempted": {
+        "local repo (context+schema+guides 5종+whitelist 3종+전일 briefing)": "11/11",
+        "WebFetch (raw.githubusercontent context.md/schema.json)": "2/2 (summarized-only → 로컬 clone으로 정독)",
+        "WebFetch (newspim/fnnews 기사 직접)": "fail:0/2 dns-blocked(ENOTFOUND)",
+        "WebSearch": "56/58 (2건 400 domain-blocked: politico/marketwatch)",
+        "시세 직접 fetch (stooq/yahoo/google/kr.investing/tradingeconomics)": "미시도 (12/9~12/12 전부 dns/proxy 차단 확인 → WebSearch 1차)",
+        "sanity (ajv validate-briefing.mjs + KST 5룰·sourceUrl 5룰·캘린더 10룰·페르소나 4종)": "pass:ERR-0/WARN-0"
+      },
+      "masking_used": [],
+      "push": {
+        "branch": "claude/adoring-fermi-jk5feq"
+      }
     }
   ],
-  "updatedAt": "2026-12-12T07:03:00+09:00"
+  "updatedAt": "2026-12-13T07:03:00+09:00"
 }
