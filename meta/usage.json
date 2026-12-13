@@ -6239,7 +6239,42 @@
       "push": {
         "branch": "claude/adoring-fermi-jk5feq"
       }
+    },
+    {
+      "date": "2026-12-14",
+      "time": "07:03",
+      "model": "claude-opus-4.8",
+      "status": "success",
+      "duration_seconds": 597,
+      "tokens_estimated": 196000,
+      "response_size_kb": 33.0,
+      "tool_calls": {
+        "WebFetch": 8,
+        "WebSearch": 20,
+        "Read": 1,
+        "Write": 0,
+        "Bash": 12
+      },
+      "news_count": {
+        "global": 12,
+        "domestic": 12
+      },
+      "source_url_coverage": "24/24",
+      "sources_attempted": {
+        "Stooq": "fail:403(network policy)",
+        "Yahoo Finance": "fail:DNS-block",
+        "Google Finance": "fail:DNS-block",
+        "Investing.com": "fail:DNS-block",
+        "Trading Economics": "fail:DNS-block",
+        "CNBC": "fail:DNS-block",
+        "raw.githubusercontent": "2/2",
+        "WebSearch": "20/20"
+      },
+      "masking_used": [],
+      "push": {
+        "branch": "claude/adoring-fermi-uwbfud"
+      }
     }
   ],
-  "updatedAt": "2026-12-13T07:03:00+09:00"
+  "updatedAt": "2026-12-14T07:12:00+09:00"
 }
