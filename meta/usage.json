@@ -6316,14 +6316,14 @@
       "model": "claude-opus-4.8",
       "status": "success",
       "duration_seconds": 857,
-      "tokens_estimated": 241000,
+      "tokens_estimated": 286000,
       "response_size_kb": 33.4,
       "tool_calls": {
-        "WebFetch": 6,
-        "WebSearch": 32,
+        "WebFetch": 7,
+        "WebSearch": 49,
         "Read": 0,
         "Write": 0,
-        "Bash": 12
+        "Bash": 22
       },
       "news_count": {
         "global": 12,
@@ -6336,7 +6336,7 @@
         "Investing.com(fetch)": "fail:DNS",
         "Trading Economics": "not attempted(fetch blocked)",
         "국내 언론 직접 fetch": "fail:DNS",
-        "WebSearch": "32/32",
+        "WebSearch": "49/52",
         "whitelist 3종(local repo)": "3/3"
       },
       "masking_used": [],
