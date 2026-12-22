@@ -1,0 +1,1250 @@
+{
+  "date": "2026-12-23",
+  "weekday": "수",
+  "generatedAt": "2026-12-23T08:07:00+09:00",
+  "us": {
+    "subNote": "12월 22일(화) 美 증시는 나흘 연속 상승을 멈췄어요. S&P 500은 0.42% 내린 7,318.07, 나스닥은 1.08% 내린 24,745.98로 마쳤고, 반도체 수출통제 법안과 S&P의 엔비디아 신용등급 강등이 겹쳐 반도체지수가 4.57% 급락했어요. 섹터 등락은 장중 집계 기준이에요.",
+    "subNoteEm": "반도체지수 4.57% 급락·엔비디아 등급 강등",
+    "comment": "성탄 주간 이틀째 뉴욕은 <b style=\"color:var(--blue);\">S&P 500 -0.42%, 나스닥 -1.08%, 다우 -0.04%</b>로 나흘 랠리를 멈췄어요. 美 하원을 통과한 반도체 수출통제 법안이 트럼프 대통령 서명만 남긴 데다, S&P가 엔비디아 신용등급을 AA에서 AA-로 낮추면서 <b style=\"color:var(--blue);\">필라델피아 반도체지수가 4.57% 내린 9,662.63</b>으로 마감했어요. 엔비디아는 4%대, AMD는 7%대, 코히런트는 13% 가까이 밀렸고, 中 정부는 맞대응을 예고했어요. 반면 호르무즈 해협 유조선 공격 확산에 WTI가 3.3% 뛴 84.34달러로 이달 최고치를 기록하며 에너지 섹터가 강했어요. 10년물 금리는 5.02%에서 보합, 달러인덱스는 106선을 지켰고, 12월 소비자신뢰지수는 92.2로 예상을 크게 밑돌았어요. 아시아 장에는 메모리·장비주 약세가 이어질 수 있고, 오늘 밤 22:30 KST 美 11월 PCE와 3분기 GDP 확정치가 1월 금리 인상 기대(80%대)를 좌우할 분기점이에요.",
+    "indices": [
+      {
+        "name": "S&P 500",
+        "tip": "12/22(화) 정규장 종가",
+        "value": "7,318.07",
+        "change": "▼ 0.42%",
+        "dir": "down"
+      },
+      {
+        "name": "나스닥 종합",
+        "tip": "12/22(화) 정규장 종가",
+        "value": "24,745.98",
+        "change": "▼ 1.08%",
+        "dir": "down"
+      },
+      {
+        "name": "다우존스",
+        "tip": "12/22(화) 정규장 종가",
+        "value": "49,781.23",
+        "change": "▼ 0.04%",
+        "dir": "down"
+      },
+      {
+        "name": "필라델피아 반도체",
+        "tip": "12/22(화) 종가 · SOX 지수",
+        "value": "9,662.63",
+        "change": "▼ 4.57%",
+        "dir": "down"
+      }
+    ],
+    "indicators": [
+      {
+        "key": "VIX",
+        "value": "17.30 ▲",
+        "dir": "up"
+      },
+      {
+        "key": "美 10년물",
+        "value": "5.02% ―",
+        "dir": "neutral"
+      },
+      {
+        "key": "달러인덱스",
+        "value": "106.10 ▼",
+        "dir": "down"
+      },
+      {
+        "key": "WTI 유가",
+        "value": "$84.34 ▲",
+        "dir": "up"
+      },
+      {
+        "key": "금",
+        "value": "$3,607 ▼",
+        "dir": "down"
+      },
+      {
+        "key": "비트코인",
+        "value": "$47,001 ▲",
+        "dir": "up"
+      }
+    ],
+    "sectorsUp": [
+      {
+        "name": "에너지",
+        "change": "+1.92%"
+      },
+      {
+        "name": "필수소비재",
+        "change": "+0.72%"
+      },
+      {
+        "name": "유틸리티",
+        "change": "+0.68%"
+      },
+      {
+        "name": "커뮤니케이션",
+        "change": "+0.59%"
+      },
+      {
+        "name": "부동산",
+        "change": "+0.50%"
+      }
+    ],
+    "sectorsDown": [
+      {
+        "name": "IT",
+        "change": "-2.72%"
+      },
+      {
+        "name": "산업재",
+        "change": "-0.36%"
+      },
+      {
+        "name": "임의소비재",
+        "change": "+0.05%"
+      },
+      {
+        "name": "소재",
+        "change": "+0.19%"
+      },
+      {
+        "name": "헬스케어",
+        "change": "+0.47%"
+      }
+    ]
+  },
+  "world": {
+    "subNote": "글로벌에서는 반도체 수출통제 법안과 엔비디아 신용등급 강등이 칩주 급락을 불렀고 호르무즈 긴장에 유가가 뛰었어요. 국내에서는 외국인 13거래일 연속 순매도 속에 코스피가 2.21% 내렸지만 방산·바이오로 순환매가 나타났어요.",
+    "subNoteEm": "칩 수출통제 충격·외국인 13일째 매도",
+    "global": [
+      {
+        "rank": "01",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "neg",
+        "title": "S&P, 엔비디아 신용등급 AA-로 강등",
+        "summary": "수출통제 위반 의혹·조사 리스크 반영, 전망 부정적 유지에 주가 4%대 하락",
+        "source": "Yahoo Finance",
+        "sourceUrl": "https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html",
+        "note": "HBM 수요 심리에 부담이에요"
+      },
+      {
+        "rank": "02",
+        "category": "증시",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "나스닥 1% 하락, 4거래일 랠리 마감",
+        "summary": "반도체 수출통제 법안 여파로 칩주 매도, 필라델피아 반도체지수 4.57% 급락",
+        "source": "CNBC",
+        "sourceUrl": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+        "note": "오늘 아시아 칩주에 부담이에요"
+      },
+      {
+        "rank": "03",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "neg",
+        "title": "AMD 7%·인텔 6% 급락, 칩주 동반 약세",
+        "summary": "의회 수출통제 법안 통과 뒤 브로드컴 4.2%, 마이크론 3.8% 하락",
+        "source": "Forbes",
+        "sourceUrl": "https://www.forbes.com/sites/zacharyfolk/2026/12/22/nvidia-down-in-premarket-after-congress-passes-export-control-bill/",
+        "note": "메모리주 동조 약세 가능성"
+      },
+      {
+        "rank": "04",
+        "category": "지정학",
+        "categoryStyle": "geo",
+        "sentiment": "neg",
+        "title": "中 \"美 칩 수출규제 악질적\"…맞대응 예고",
+        "summary": "中 정부, 국가안보 개념 확대 비판하며 대응 조치 시사, 메모리 업체 영향 점검",
+        "source": "TRT World",
+        "sourceUrl": "https://www.trtworld.com/article/8f04f4ae3728",
+        "note": "美中 갈등이 韓 칩에 변수"
+      },
+      {
+        "rank": "05",
+        "category": "AI",
+        "categoryStyle": "tech",
+        "sentiment": "neg",
+        "title": "코히런트 13% 급락, AI 광통신주 투매",
+        "summary": "수출통제·엔비디아 강등 겹치며 S&P 500 최대 낙폭, 나스닥 하락 주도",
+        "source": "Invezz",
+        "sourceUrl": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/",
+        "note": "AI 부품주 심리 위축 신호"
+      },
+      {
+        "rank": "06",
+        "category": "지정학",
+        "categoryStyle": "geo",
+        "sentiment": "neg",
+        "title": "호르무즈 유조선 공격 확산, 유가 급등",
+        "summary": "WTI 3.3% 오른 84.34달러로 이달 최고치, 브렌트 93달러대 마감",
+        "source": "Rigzone",
+        "sourceUrl": "https://www.rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article",
+        "note": "정유 수혜·항공 부담 갈려요"
+      },
+      {
+        "rank": "07",
+        "category": "통화정책",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "PCE 앞두고 美 1월 금리인상 베팅 80%대",
+        "summary": "11월 물가 둔화 예상에도 연준이 1월 추가 인상할 수 있다는 분석 확산",
+        "source": "Yahoo Finance",
+        "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/pce-inflation-report-prices-may-174311320.html",
+        "note": "오늘 밤 22:30 PCE 주목"
+      },
+      {
+        "rank": "08",
+        "category": "거시",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "美 12월 소비자신뢰 92.2, 10.2p 급락",
+        "summary": "대선 후 상승분 대부분 반납, 기대지수 73.8로 하락하며 예상치 크게 밑돌아",
+        "source": "Quartz",
+        "sourceUrl": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226",
+        "note": "美 소비 둔화 우려 신호예요"
+      },
+      {
+        "rank": "09",
+        "category": "원자재",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "금값 3,600달러 하회, 은 2.5% 급락",
+        "summary": "美 국채금리 5% 상회와 연준 인상 기대에 귀금속 약세, 11월 말 이후 최저",
+        "source": "Kitco",
+        "sourceUrl": "https://www.kitco.com/news/article/2026-12-22/gold-breaks-below-3600-silver-sheds-25-treasury-yields-climb-fed-rate-hike",
+        "note": "고금리에 안전자산도 약세"
+      },
+      {
+        "rank": "10",
+        "category": "관세",
+        "categoryStyle": "geo",
+        "sentiment": "neu",
+        "title": "트럼프, 무연탄 수입에 100% 관세",
+        "summary": "내년 1월 11일 시행, 한국·일본·EU 등은 합산 15% 상한 적용",
+        "source": "Yahoo Finance",
+        "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/trump-imposes-100-tariff-u-225656111.html",
+        "note": "韓은 15% 상한이라 제한적"
+      },
+      {
+        "rank": "11",
+        "category": "환율",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "달러인덱스 106선 유지, PCE 대기",
+        "summary": "지난주 21개월 고점 106.65에서 소폭 밀린 뒤 물가 지표 앞두고 관망",
+        "source": "FXStreet",
+        "sourceUrl": "https://www.fxstreet.com/news/us-dollar-index-dxy-holds-above-10600-as-bulls-await-us-pce-for-fed-rate-cues-202612220428",
+        "note": "원화 약세 압력 이어질 수도"
+      },
+      {
+        "rank": "12",
+        "category": "가상자산",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "비트코인 장 후반 4%대 반등",
+        "summary": "나스닥 약세 속 비트코인 급반등, 美 10년물 5.02% 보합·달러 소폭 하락",
+        "source": "Babypips",
+        "sourceUrl": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22",
+        "note": "위험자산 심리 일부 회복"
+      }
+    ],
+    "domestic": [
+      {
+        "rank": "01",
+        "category": "증시",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "코스피 2.21% 하락, 5,173 마감",
+        "summary": "美 반도체 수출통제 법안 가결 여파로 반도체주 급락, 하루 만에 5,200선 내줘",
+        "source": "한국경제",
+        "sourceUrl": "https://www.hankyung.com/article/202612225738i",
+        "note": "반도체 쏠림 리스크 재확인"
+      },
+      {
+        "rank": "02",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "neg",
+        "title": "'18만전자·120만닉스' 무너져",
+        "summary": "삼성전자 17만원대·SK하이닉스 117만원대로 밀리며 외국인 1조원대 매도",
+        "source": "파이낸셜뉴스",
+        "sourceUrl": "https://www.fnnews.com/news/202612221634564611",
+        "note": "대형 반도체 변동성 커졌어요"
+      },
+      {
+        "rank": "03",
+        "category": "수급",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "외국인 13거래일째 순매도, 환율 1,339원",
+        "summary": "원·달러 6.9원 올라 4거래일 만에 상승, 외국인 1조1,320억원 순매도",
+        "source": "뉴스1",
+        "sourceUrl": "https://www.news1.kr/finance/market-exr/6395434",
+        "note": "환율·수급 동반 부담이에요"
+      },
+      {
+        "rank": "04",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "neu",
+        "title": "美 수출통제 강화…삼전·닉스 中공장 변수",
+        "summary": "기존 공장 예외 거론되나 장비 반입 허가 등 투자 전략에 불확실성 남아",
+        "source": "파이낸셜뉴스",
+        "sourceUrl": "https://www.fnnews.com/news/202612221146478675",
+        "note": "中공장 허가 갱신이 관건"
+      },
+      {
+        "rank": "05",
+        "category": "반도체장비",
+        "categoryStyle": "tech",
+        "sentiment": "neg",
+        "title": "소부장株 된서리, 삼전닉스보다 더 빠져",
+        "summary": "동맹국 장비 통제 요구 조항에 한미반도체·장비주 낙폭이 대형주 웃돌아",
+        "source": "서울경제",
+        "sourceUrl": "https://m.sedaily.com/article/20129598",
+        "note": "장비주 中 매출 노출 점검"
+      },
+      {
+        "rank": "06",
+        "category": "조선·방산",
+        "categoryStyle": "tech",
+        "sentiment": "pos",
+        "title": "K방산 이틀 연속 강세…빅4 수주 기대",
+        "summary": "반도체 약세 속 방산주로 매수 이동, 내년 빅4 수주 큰 폭 증가 전망",
+        "source": "한국경제",
+        "sourceUrl": "https://www.hankyung.com/article/202612225695i",
+        "note": "순환매 수혜 업종 부각돼요"
+      },
+      {
+        "rank": "07",
+        "category": "정책",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "정부, 내년 성장률 3.9% 전망",
+        "summary": "2027 경제정책방향 발표, 민생 50조원 투입·반도체·AI 성과 확산 추진",
+        "source": "헤럴드경제",
+        "sourceUrl": "https://biz.heraldcorp.com/article/10977131",
+        "note": "내수 정책 기대 요인이에요"
+      },
+      {
+        "rank": "08",
+        "category": "물가",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "11월 생산자물가 0.4%↓, 4개월 만에 하락",
+        "summary": "축산물·공산품 내려 전월 대비 하락했지만 전년 대비로는 6.6% 상승",
+        "source": "쿠키뉴스",
+        "sourceUrl": "https://www.kukinews.com/article/view/kuk202612220056",
+        "note": "비용 압력은 아직 남아요"
+      },
+      {
+        "rank": "09",
+        "category": "ETF",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "반도체 급락에 인버스 ETF 10%대 상승",
+        "summary": "반도체 레버리지 ETF 급락한 반면 인버스·방산 ETF는 강세 흐름",
+        "source": "뉴스핌",
+        "sourceUrl": "https://www.newspim.com/news/view/20261222001000",
+        "note": "변동성 베팅 확대 신호예요"
+      },
+      {
+        "rank": "10",
+        "category": "채권",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "1월 채권시장 심리 두 달 만에 개선",
+        "summary": "금리전망 BMSI 79.0으로 7.0p 상승, 물가 안정 기대에 금리 하락 전망 늘어",
+        "source": "뉴스핌",
+        "sourceUrl": "https://newspim.com/news/view/20261222000354",
+        "note": "금리 부담 완화 기대 요인"
+      },
+      {
+        "rank": "11",
+        "category": "바이오",
+        "categoryStyle": "tech",
+        "sentiment": "pos",
+        "title": "지수 급락에도 제약·바이오 역주행",
+        "summary": "美 바이오시밀러 규제 완화 법안 의결에 삼성바이오로직스 2.9% 상승",
+        "source": "메디코파마",
+        "sourceUrl": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71051",
+        "note": "방어 업종으로 관심 이동"
+      },
+      {
+        "rank": "12",
+        "category": "반도체장비",
+        "categoryStyle": "tech",
+        "sentiment": "neg",
+        "title": "中 장비시장 35%…韓 장비업계 긴장",
+        "summary": "美 수출통제가 동맹국 장비 수출·유지보수까지 겨냥해 국내 업체 부담 우려",
+        "source": "서울경제",
+        "sourceUrl": "https://m.sedaily.com/article/20129955",
+        "note": "장비 수출 둔화 가능성 주목"
+      }
+    ]
+  },
+  "kr": {
+    "subNote": "아래 수치는 12월 22일(화) 마감값이에요. 코스피는 외국인이 1조1,319억원을 팔며 2.21% 내린 5,173.41로 마쳤고, 외국인 매도는 13거래일째예요. 간밤 美 반도체지수가 4.57% 급락해 오늘도 반도체 중심으로 변동성이 이어질 수 있어요.",
+    "subNoteEm": "코스피 5,173·반도체 급락 속 방산 강세",
+    "comment": "화요일 국장은 美 하원의 반도체 수출통제 법안 가결 충격을 그대로 받았어요. <b style=\"color:var(--blue);\">코스피는 2.21% 내린 5,173.41</b>로 마감하며 전날 상승분을 대부분 반납했고, 코스닥도 1.97% 내린 744.27이었어요. 삼성전자가 3.61% 내린 17만8,900원, SK하이닉스가 5.21% 내린 118만2,000원에 마쳤고, 한미반도체(-6.56%)와 삼성전기(-5.70%) 같은 소부장주의 낙폭이 더 컸어요. 수급은 <b style=\"color:var(--blue);\">외국인이 1조1,319억원을 팔아 13거래일 연속 순매도</b>한 반면 개인이 1조45억원을 받아냈어요. 그래도 순환매는 살아 있었어요. 한국항공우주가 6.22%, 한화에어로스페이스가 3.86% 오르며 방산이 강했고, 기아(+3.68%)와 삼성바이오로직스(+2.93%)도 올랐어요. 환율은 6.9원 오른 1,339.3원으로 4거래일 만에 상승했어요. 간밤 美 반도체지수가 4.57% 더 빠진 만큼 오늘도 반도체 약세가 이어질 수 있고, 밤 22:30 美 PCE를 앞둔 관망 심리도 겹칠 수 있어요. 투자 판단은 본인 책임이라는 점도 함께 챙겨 주세요.",
+    "expectedRange": "코스피 5,080 ~ 5,200 부근",
+    "indices": [
+      {
+        "name": "코스피",
+        "tip": "12/22(화) 정규장 종가 · KRX",
+        "value": "5,173.41",
+        "change": "▼ 2.21%",
+        "dir": "down"
+      },
+      {
+        "name": "코스닥",
+        "tip": "12/22(화) 정규장 종가 · KRX",
+        "value": "744.27",
+        "change": "▼ 1.97%",
+        "dir": "down"
+      }
+    ],
+    "flow": [
+      {
+        "key": "원/달러 환율",
+        "value": "1,339.3원 ▲ 6.9원",
+        "dir": "up"
+      },
+      {
+        "key": "외국인 13거래일 누적",
+        "value": "순매도 약 13조원",
+        "dir": "down"
+      }
+    ],
+    "supply": [
+      {
+        "who": "외국인",
+        "amount": "-1조1,319억",
+        "dir": "sell"
+      },
+      {
+        "who": "기관",
+        "amount": "+63억",
+        "dir": "buy"
+      },
+      {
+        "who": "개인",
+        "amount": "+1조45억",
+        "dir": "buy"
+      }
+    ],
+    "sectorsUp": [
+      {
+        "theme": "우주항공",
+        "stockName": "한국항공우주",
+        "stockChange": "+6.22%"
+      },
+      {
+        "theme": "방산",
+        "stockName": "한화에어로스페이스",
+        "stockChange": "+3.86%"
+      },
+      {
+        "theme": "자동차",
+        "stockName": "기아",
+        "stockChange": "+3.68%"
+      },
+      {
+        "theme": "제약·CDMO",
+        "stockName": "삼성바이오로직스",
+        "stockChange": "+2.93%"
+      },
+      {
+        "theme": "완성차",
+        "stockName": "현대차",
+        "stockChange": "+0.64%"
+      }
+    ],
+    "sectorsDown": [
+      {
+        "theme": "반도체장비",
+        "stockName": "한미반도체",
+        "stockChange": "-6.56%"
+      },
+      {
+        "theme": "전자부품",
+        "stockName": "삼성전기",
+        "stockChange": "-5.70%"
+      },
+      {
+        "theme": "HBM",
+        "stockName": "SK하이닉스",
+        "stockChange": "-5.21%"
+      },
+      {
+        "theme": "반도체",
+        "stockName": "삼성전자",
+        "stockChange": "-3.61%"
+      },
+      {
+        "theme": "2차전지",
+        "stockName": "LG에너지솔루션",
+        "stockChange": "-0.43%"
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "SK하이닉스",
+        "badge": "수출통제 직격",
+        "badgeType": "down",
+        "desc": "中공장 장비 반입 허가가 12/31 만료라 갱신 소식을 지켜볼 만해요"
+      },
+      {
+        "name": "한미반도체",
+        "badge": "소부장 약세",
+        "badgeType": "down",
+        "desc": "동맹국 장비 통제 조항이 中 매출에 미칠 영향을 점검해 볼 만해요"
+      },
+      {
+        "name": "한화에어로스페이스",
+        "badge": "방산 순환매",
+        "badgeType": "up",
+        "desc": "반도체 약세 속 수급이 방산으로 이어질지 흐름을 볼 만해요"
+      },
+      {
+        "name": "삼성바이오로직스",
+        "badge": "방어 업종",
+        "badgeType": "up",
+        "desc": "美 바이오시밀러 규제 완화 의결로 바이오 심리를 함께 볼 만해요"
+      }
+    ],
+    "health": [
+      {
+        "key": "투자자 예탁금",
+        "tip": "대기 자금 · 12/21 금투협",
+        "value": "87.2조",
+        "subIcon": "▼",
+        "subDir": "down"
+      },
+      {
+        "key": "신용융자 잔고",
+        "tip": "빚투 규모 · 12/21 금투협",
+        "value": "25.8조",
+        "subIcon": "▲",
+        "subDir": "up"
+      }
+    ]
+  },
+  "calendar": {
+    "subNote": "오늘 밤 22:30 KST 美 11월 PCE 물가와 3분기 GDP 확정치, 내구재 수주가 한꺼번에 나와요. 국내는 한국은행 금융안정회의가 예정돼 있고, 반도체 수출통제 법안은 트럼프 대통령 서명을 기다리고 있어요.",
+    "subNoteEm": "오늘 밤 22:30 美 PCE·GDP 동시 발표",
+    "riskSentiment": "위험회피 우위",
+    "domestic": {
+      "timed": [],
+      "untimed": [
+        {
+          "event": "한국은행 금융안정회의",
+          "when": "미정"
+        }
+      ]
+    },
+    "global": {
+      "timed": [
+        {
+          "time": "22:30",
+          "event": "美 11월 개인소비지출(PCE) 물가지수",
+          "important": true
+        },
+        {
+          "time": "22:30",
+          "event": "美 3분기 GDP 확정치",
+          "important": false
+        },
+        {
+          "time": "22:30",
+          "event": "美 11월 내구재 신규수주",
+          "important": false
+        }
+      ],
+      "untimed": [
+        {
+          "event": "ECB 인상 금리(예금 2.75%) 적용 시작",
+          "when": "종일"
+        },
+        {
+          "event": "美 수출통제 현대화법 대통령 서명 대기",
+          "when": "미정"
+        }
+      ]
+    },
+    "theme": "美 반도체 수출통제 법안과 엔비디아 신용등급 강등으로 간밤 반도체지수가 4.57% 빠지면서, 오늘 국장은 반도체 약세 연장과 방산·바이오 순환매가 맞서는 하루가 될 수 있어요. 외국인 순매도가 14거래일째로 이어질지, 밤 PCE 발표를 앞두고 관망이 짙어질지가 관전 포인트예요.",
+    "checks": [
+      "반도체·소부장주 추가 하락 폭과 저가 매수 유입 여부",
+      "외국인 순매도가 14거래일째로 이어지는지",
+      "방산·바이오 순환매가 이어지는지",
+      "원/달러 1,340원 안착 여부",
+      "밤 22:30 美 PCE 결과에 따른 1월 금리 인상 기대 변화"
+    ]
+  },
+  "calendarWeek": {
+    "start": "2026-12-20",
+    "end": "2026-12-26",
+    "days": [
+      {
+        "date": "2026-12-20",
+        "weekday": "일",
+        "items": []
+      },
+      {
+        "date": "2026-12-21",
+        "weekday": "월",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "12월 1~20일 수출입동향 (관세청)",
+            "important": true,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "앤스로픽 나스닥100 지수 편입 적용 (개장 전)",
+            "important": true,
+            "category": "market"
+          },
+          {
+            "region": "global",
+            "event": "美 하원, 반도체 수출통제법 가결 (331-0)",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "中 12월 대출우대금리(LPR) 발표",
+            "important": false,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "트럼프, 무연탄 수입 100% 관세 포고 (내년 1/11 시행)",
+            "important": false,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "weekday": "화",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 수출통제 현대화법 대통령 서명 대기",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "美 ADP 주간 고용 변화",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "domestic",
+            "event": "정부 2027년 경제정책방향 발표 (성장률 3.9% 전망)",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "domestic",
+            "event": "한국은행 11월 생산자물가지수 (전월비 -0.4%)",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "美 12월 컨퍼런스보드 소비자신뢰지수 92.2",
+            "important": false,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "weekday": "수",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 11월 개인소비지출(PCE) 물가지수",
+            "important": true,
+            "category": "macro",
+            "time": "22:30"
+          },
+          {
+            "region": "global",
+            "event": "美 3분기 GDP 확정치",
+            "important": false,
+            "category": "macro",
+            "time": "22:30"
+          },
+          {
+            "region": "global",
+            "event": "美 11월 내구재 신규수주",
+            "important": false,
+            "category": "macro",
+            "time": "22:30"
+          },
+          {
+            "region": "domestic",
+            "event": "한국은행 금융안정회의",
+            "important": false,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "ECB 인상 금리(예금 2.75%) 적용 시작",
+            "important": false,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "美 수출통제 현대화법 대통령 서명 대기",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "weekday": "목",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "한국은행 12월 소비자동향조사(소비자심리지수)",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "美 11월 신규 주택매매 (현지 23일 10:00)",
+            "important": false,
+            "category": "macro",
+            "time": "00:00"
+          },
+          {
+            "region": "global",
+            "event": "美 주간 신규 실업수당 청구",
+            "important": false,
+            "category": "macro",
+            "time": "22:30"
+          },
+          {
+            "region": "global",
+            "event": "성탄절 전야 美 증시 조기 폐장 (현지 13:00)",
+            "important": false,
+            "category": "holiday"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "weekday": "금",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "성탄절 국내 증시 휴장",
+            "important": true,
+            "category": "holiday"
+          },
+          {
+            "region": "global",
+            "event": "성탄절 美 증시 휴장",
+            "important": true,
+            "category": "holiday"
+          },
+          {
+            "region": "global",
+            "event": "日 12월 도쿄 소비자물가지수",
+            "important": false,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-26",
+        "weekday": "토",
+        "items": []
+      }
+    ]
+  },
+  "calendarMonth": {
+    "year": 2026,
+    "month": 12,
+    "days": [
+      {
+        "date": "2026-12-02",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "11월 소비자물가동향 (국가데이터처)",
+            "important": false,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "items": [
+          {
+            "region": "global",
+            "event": "AWS re:Invent 2026 종료 (11/30~12/4)",
+            "important": false,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "items": [
+          {
+            "region": "global",
+            "event": "NeurIPS 2026 개막 (시드니)",
+            "important": false,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "items": [
+          {
+            "region": "global",
+            "event": "NeurIPS 2026 메인 콘퍼런스 개막 (시드니)",
+            "important": true,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 연준 FOMC 기준금리 0.25%p 인상 발표",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "브로드컴 FY26 4분기 실적 발표",
+            "important": true,
+            "category": "earnings"
+          },
+          {
+            "region": "domestic",
+            "event": "코스피200 선물·옵션 12월 동시만기",
+            "important": true,
+            "category": "market"
+          },
+          {
+            "region": "global",
+            "event": "美 11월 소비자물가지수(CPI)",
+            "important": true,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 상원 임시예산안 가결 (82-14)",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "NeurIPS 2026 메인 콘퍼런스 종료",
+            "important": false,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-12",
+        "items": [
+          {
+            "region": "global",
+            "event": "트럼프 대통령 임시예산안 서명 (셧다운 회피)",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-13",
+        "items": [
+          {
+            "region": "global",
+            "event": "시진핑 中 국가주석 방미 (G20 참석, ~16일)",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-14",
+        "items": [
+          {
+            "region": "global",
+            "event": "G20 정상회의 개막 (마이애미, 현지 14일)",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "SK하이닉스 20조원 자사주 매입 종료",
+            "important": true,
+            "category": "market"
+          },
+          {
+            "region": "global",
+            "event": "中 11월 소매판매·산업생산",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "美 11월 생산자물가지수(PPI)",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "G20 정상회의 폐막 (마이애미, 현지 15일)",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-16",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "11월 고용동향 (국가데이터처)",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "美 11월 소매판매",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "美 12월 S&P글로벌 PMI 잠정치",
+            "important": false,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "items": [
+          {
+            "region": "global",
+            "event": "영란은행 기준금리 결정",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "ECB 통화정책 결정",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "美 주간 신규 실업수당 청구·11월 주택착공",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "라가르드 ECB 총재 기자회견",
+            "important": false,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "러트닉 美 상무장관 상원 은행위 청문회 (엔비디아 대중 수출)",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "日銀 금융정책결정회의 개막 (17~18일)",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "items": [
+          {
+            "region": "global",
+            "event": "마이크론 FY27 1분기 실적 발표 (현지 17일 장 마감 후)",
+            "important": true,
+            "category": "earnings"
+          },
+          {
+            "region": "global",
+            "event": "日銀 기준금리 1.25%→1.50% 인상 결정 (31년 만의 최고)",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "美 12월 선물·옵션 동시만기 (네 마녀의 날)",
+            "important": true,
+            "category": "market"
+          },
+          {
+            "region": "global",
+            "event": "美 12월 미시간대 소비자심리지수 확정치 56.4",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "domestic",
+            "event": "소비자물가지수 2025년 기준 개편 결과 공표 (국가데이터처)",
+            "important": false,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 상원, AI 반도체 수출통제 3법 만장일치 가결",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "12월 1~20일 수출입동향 (관세청)",
+            "important": true,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "앤스로픽 나스닥100 지수 편입 적용 (개장 전)",
+            "important": true,
+            "category": "market"
+          },
+          {
+            "region": "global",
+            "event": "美 하원, 반도체 수출통제법 가결 (331-0)",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "中 12월 대출우대금리(LPR) 발표",
+            "important": false,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "트럼프, 무연탄 수입 100% 관세 포고 (내년 1/11 시행)",
+            "important": false,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 수출통제 현대화법 대통령 서명 대기",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "美 ADP 주간 고용 변화",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "domestic",
+            "event": "정부 2027년 경제정책방향 발표 (성장률 3.9% 전망)",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "domestic",
+            "event": "한국은행 11월 생산자물가지수 (전월비 -0.4%)",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "美 12월 컨퍼런스보드 소비자신뢰지수 92.2",
+            "important": false,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 11월 개인소비지출(PCE) 물가지수",
+            "important": true,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "美 3분기 GDP 확정치",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "美 11월 내구재 신규수주",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "domestic",
+            "event": "한국은행 금융안정회의",
+            "important": false,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "ECB 인상 금리(예금 2.75%) 적용 시작",
+            "important": false,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "美 수출통제 현대화법 대통령 서명 대기",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "한국은행 12월 소비자동향조사(소비자심리지수)",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "美 11월 신규 주택매매 (현지 23일 10:00)",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "美 주간 신규 실업수당 청구",
+            "important": false,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "성탄절 전야 美 증시 조기 폐장 (현지 13:00)",
+            "important": false,
+            "category": "holiday"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "items": [
+          {
+            "region": "global",
+            "event": "성탄절 美 증시 휴장",
+            "important": true,
+            "category": "holiday"
+          },
+          {
+            "region": "domestic",
+            "event": "성탄절 국내 증시 휴장",
+            "important": true,
+            "category": "holiday"
+          },
+          {
+            "region": "global",
+            "event": "日 12월 도쿄 소비자물가지수",
+            "important": false,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-28",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "12월 결산 배당 수령 위한 최종 매수일",
+            "important": true,
+            "category": "market"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-29",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "12월 결산법인 배당락일",
+            "important": true,
+            "category": "market"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "2026년 국내 증시 폐장일 (최종 매매거래일)",
+            "important": true,
+            "category": "market"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-31",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "연말 국내 증시 휴장",
+            "important": true,
+            "category": "holiday"
+          }
+        ]
+      }
+    ]
+  }
+}
