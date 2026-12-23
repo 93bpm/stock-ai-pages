@@ -6581,7 +6581,38 @@
       "push": {
         "branch": "claude/adoring-fermi-lu18ma"
       }
+    },
+    {
+      "date": "2026-12-24",
+      "time": "08:03",
+      "model": "claude-opus-5.5",
+      "status": "success",
+      "duration_seconds": 421,
+      "tokens_estimated": 180000,
+      "response_size_kb": 42.5,
+      "tool_calls": {
+        "WebFetch": 1,
+        "WebSearch": 44,
+        "Read": 0,
+        "Write": 0,
+        "Bash": 13
+      },
+      "news_count": {
+        "global": 12,
+        "domestic": 12
+      },
+      "source_url_coverage": "24/24",
+      "sources_attempted": {
+        "newspim(WebFetch)": "fail:DNS(network policy)",
+        "WebSearch": "42/44 (2건 도메인 필터 400)",
+        "whitelist 3종(local repo)": "3/3",
+        "guides+schema(local repo)": "7/7"
+      },
+      "masking_used": [],
+      "push": {
+        "branch": "claude/adoring-fermi-ckarbm"
+      }
     }
   ],
-  "updatedAt": "2026-12-23T08:08:00+09:00"
+  "updatedAt": "2026-12-24T08:09:00+09:00"
 }
