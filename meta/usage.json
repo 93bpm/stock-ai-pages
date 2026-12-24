@@ -6612,7 +6612,38 @@
       "push": {
         "branch": "claude/adoring-fermi-ckarbm"
       }
+    },
+    {
+      "date": "2026-12-25",
+      "time": "08:03",
+      "model": "claude-opus-5.5",
+      "status": "success",
+      "duration_seconds": 361,
+      "tokens_estimated": 175000,
+      "response_size_kb": 42.9,
+      "tool_calls": {
+        "WebFetch": 3,
+        "WebSearch": 40,
+        "Read": 0,
+        "Write": 0,
+        "Bash": 12
+      },
+      "news_count": {
+        "global": 12,
+        "domestic": 12
+      },
+      "source_url_coverage": "24/24",
+      "sources_attempted": {
+        "finance.yahoo.com/investinglive/en.edaily(WebFetch)": "fail:DNS(network policy)",
+        "WebSearch": "38/40 (2건 도메인 필터 400)",
+        "whitelist 3종(local repo)": "3/3",
+        "guides+schema(local repo)": "7/7"
+      },
+      "masking_used": [],
+      "push": {
+        "branch": "claude/adoring-fermi-sheepk"
+      }
     }
   ],
-  "updatedAt": "2026-12-24T08:09:00+09:00"
+  "updatedAt": "2026-12-25T08:09:00+09:00"
 }
