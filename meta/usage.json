@@ -6800,6 +6800,37 @@
       "push": {
         "branch": "claude/adoring-fermi-fxoka8"
       }
+    },
+    {
+      "date": "2026-12-31",
+      "time": "08:03",
+      "model": "claude-opus-5.5",
+      "status": "success",
+      "duration_seconds": 335,
+      "tokens_estimated": 280000,
+      "response_size_kb": 40.8,
+      "tool_calls": {
+        "WebFetch": 11,
+        "WebSearch": 47,
+        "Read": 0,
+        "Write": 0,
+        "Bash": 14
+      },
+      "news_count": {
+        "global": 12,
+        "domestic": 12
+      },
+      "source_url_coverage": "24/24",
+      "sources_attempted": {
+        "finance.yahoo.com/google.com/longbridge.com/investinglive.com/weeklytoday.com(WebFetch)": "fail:DNS(network policy)",
+        "WebSearch": "47/47",
+        "whitelist 3종(local repo)": "3/3",
+        "guides+schema(local repo)": "5/5"
+      },
+      "masking_used": [],
+      "push": {
+        "branch": "claude/adoring-fermi-ns1swg"
+      }
     }
   ],
   "updatedAt": "2026-12-30T08:03:00+09:00"
