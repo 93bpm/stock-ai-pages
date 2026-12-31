@@ -6831,7 +6831,39 @@
       "push": {
         "branch": "claude/adoring-fermi-ns1swg"
       }
+    },
+    {
+      "date": "2027-01-01",
+      "time": "08:03",
+      "model": "claude-opus-5.5",
+      "status": "success",
+      "duration_seconds": 392,
+      "tokens_estimated": 300000,
+      "response_size_kb": 30.2,
+      "tool_calls": {
+        "WebFetch": 4,
+        "WebSearch": 63,
+        "Read": 0,
+        "Write": 0,
+        "Bash": 17
+      },
+      "news_count": {
+        "global": 12,
+        "domestic": 12
+      },
+      "source_url_coverage": "24/24",
+      "sources_attempted": {
+        "finance.yahoo.com/fool.com/swingfolio.com/cnbc.com(WebFetch)": "fail:DNS(network policy)",
+        "WebSearch": "57/63 (6건 einfomax·politico 도메인 거부 후 재시도)",
+        "whitelist 3종(local repo)": "3/3",
+        "guides+schema(local repo)": "5/5",
+        "KRX 시총 화이트리스트 월간 갱신": "skip:네트워크 차단(tickers 유지)"
+      },
+      "masking_used": [],
+      "push": {
+        "branch": "claude/adoring-fermi-s8d6da"
+      }
     }
   ],
-  "updatedAt": "2026-12-30T08:03:00+09:00"
+  "updatedAt": "2027-01-01T08:03:00+09:00"
 }

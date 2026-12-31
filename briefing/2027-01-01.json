@@ -1,0 +1,878 @@
+{
+  "date": "2027-01-01",
+  "weekday": "금",
+  "generatedAt": "2027-01-01T08:03:00+09:00",
+  "us": {
+    "subNote": "오늘(1일)은 신정으로 美 증시가 휴장해서 12월 31일(목) 마감값 기준이에요. 3대 지수는 나흘째 내렸지만 연간으로 S&P 500은 6.1% 올랐어요. 섹터는 에너지·산업재·IT는 마감, 나머지는 장중 집계 기준이에요.",
+    "subNoteEm": "이란 재공습설·구리 관세에 4일 연속 하락, 美 10년물 5.21%",
+    "comment": "올해 마지막 거래일 뉴욕은 나흘 연속 밀렸어요. 美 백악관이 이란 추가 공습을 검토한다는 뉴욕타임스 보도에 <b style=\"color:var(--blue);\">WTI가 5.9% 뛴 80.87달러</b>에 마감했고, 트럼프 대통령이 정제 구리 15% 관세(1월 1일 시행)를 발표하면서 구리 선물은 10% 급등했어요. 물가 우려에 <b style=\"color:var(--blue);\">美 10년물은 5.2%대로 연말 기준 1999년 이후 최고</b>까지 올랐고, 1월 FOMC 인상 확률도 85% 안팎이에요. 이에 <b style=\"color:var(--blue);\">S&P 500 -0.90%, 나스닥 -0.96%, 다우 -0.88%</b>로 마쳤고 필라델피아 반도체지수도 2% 가까이 내렸어요. 엔비디아는 연간 28% 하락으로 한 해를 마쳤어요. 반면 에너지 섹터와 프리포트-맥모란 같은 구리주는 강했어요. 국내 증시는 1월 4일(월) 오전 10시에 새해 첫 장을 여는데, 반도체 약세와 고금리 흐름이 출발에 부담이 될 수 있어요. 투자 판단은 본인 책임이에요.",
+    "indices": [
+      {
+        "name": "S&P 500",
+        "tip": "12/31(목) 정규장 종가",
+        "value": "7,265.61",
+        "change": "▼ 0.90%",
+        "dir": "down"
+      },
+      {
+        "name": "나스닥 종합",
+        "tip": "12/31(목) 정규장 종가",
+        "value": "24,493.17",
+        "change": "▼ 0.96%",
+        "dir": "down"
+      },
+      {
+        "name": "다우존스",
+        "tip": "12/31(목) 정규장 종가",
+        "value": "49,520.78",
+        "change": "▼ 0.88%",
+        "dir": "down"
+      },
+      {
+        "name": "필라델피아 반도체",
+        "tip": "12/31(목) 정규장 종가",
+        "value": "9,305.25",
+        "change": "▼ 1.96%",
+        "dir": "down"
+      }
+    ],
+    "indicators": [
+      {
+        "key": "VIX",
+        "value": "17.68 ▲",
+        "dir": "up"
+      },
+      {
+        "key": "美 10년물",
+        "value": "5.21% ▲",
+        "dir": "up"
+      },
+      {
+        "key": "달러인덱스",
+        "value": "107.5 ▲",
+        "dir": "up"
+      },
+      {
+        "key": "WTI 유가",
+        "value": "$80.87 ▲",
+        "dir": "up"
+      },
+      {
+        "key": "금",
+        "value": "$3,586 ▲",
+        "dir": "up"
+      },
+      {
+        "key": "비트코인",
+        "value": "$51,059 ▲",
+        "dir": "up"
+      }
+    ],
+    "sectorsUp": [
+      {
+        "name": "에너지",
+        "change": "+0.11%"
+      },
+      {
+        "name": "소재",
+        "change": "+0.06%"
+      },
+      {
+        "name": "필수소비재",
+        "change": "-0.52%"
+      },
+      {
+        "name": "헬스케어",
+        "change": "-0.55%"
+      },
+      {
+        "name": "유틸리티",
+        "change": "-0.74%"
+      }
+    ],
+    "sectorsDown": [
+      {
+        "name": "산업재",
+        "change": "-1.49%"
+      },
+      {
+        "name": "IT",
+        "change": "-1.37%"
+      },
+      {
+        "name": "임의소비재",
+        "change": "-1.12%"
+      },
+      {
+        "name": "부동산",
+        "change": "-1.01%"
+      },
+      {
+        "name": "커뮤니케이션",
+        "change": "-0.89%"
+      }
+    ]
+  },
+  "world": {
+    "subNote": "글로벌에선 이란 재공습설과 구리 관세에 유가·금리가 뛰며 美 증시가 나흘째 내렸고, 엔비디아는 연간 28% 하락으로 마쳤어요. 국내에선 원·달러가 1,326원으로 연간 113원 내렸고, 1월 4일 오전 10시 새해 첫 장이 열려요.",
+    "subNoteEm": "유가·금리 급등 속 美 증시 약세 마감, 국장은 1월 4일 첫 시험대",
+    "global": [
+      {
+        "rank": "01",
+        "category": "美 증시",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "美 증시 4일째 하락, S&P 연 6%↑",
+        "summary": "올해 마지막 거래일 3대 지수가 나흘째 내려 S&P 500 연간 상승률이 6%로 줄었어요",
+        "source": "CNBC",
+        "sourceUrl": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+        "note": "새해 첫 장 심리에 부담이에요"
+      },
+      {
+        "rank": "02",
+        "category": "지정학",
+        "categoryStyle": "geo",
+        "sentiment": "neg",
+        "title": "이란 재공습 검토설에 유가 급등",
+        "summary": "트럼프 대통령의 이란 추가 공습 검토 보도에 WTI가 80.87달러로 5.9% 올랐어요",
+        "source": "CNBC",
+        "sourceUrl": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+        "note": "정유주엔 호재, 항공·화학엔 부담"
+      },
+      {
+        "rank": "03",
+        "category": "금리",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "美 10년물 5.2%, 25년來 연말 최고",
+        "summary": "유가 급등에 물가 우려가 커지며 美 10년물 금리가 5.2%대로 올랐어요",
+        "source": "CNBC",
+        "sourceUrl": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+        "note": "성장주·외인 수급에 부담이에요"
+      },
+      {
+        "rank": "04",
+        "category": "원자재",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "정제 구리 15% 관세에 구리값 급등",
+        "summary": "1월 1일 시행되는 정제 구리 15% 관세 발표에 美 구리 선물이 10% 뛰었어요",
+        "source": "CNBC",
+        "sourceUrl": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+        "note": "전선·비철금속주 변동성 커져요"
+      },
+      {
+        "rank": "05",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "neg",
+        "title": "엔비디아, 연간 28% 하락 마감",
+        "summary": "엔비디아가 2026년을 28% 하락으로 마치며 시가총액 1조3천억달러가 사라졌어요",
+        "source": "Investing.com",
+        "sourceUrl": "https://uk.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5056577",
+        "note": "HBM 수요 심리 점검이 필요해요"
+      },
+      {
+        "rank": "06",
+        "category": "통화정책",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "연준, 2027년 추가 인상 시사",
+        "summary": "12월 FOMC 의사록에서 위원 다수가 내년 추가 인상을 지지한 것으로 나타났어요",
+        "source": "Yahoo Finance",
+        "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/fed-signals-more-hikes-2027-215402815.html",
+        "note": "1월 27일 FOMC가 분수령이에요"
+      },
+      {
+        "rank": "07",
+        "category": "지정학",
+        "categoryStyle": "geo",
+        "sentiment": "neg",
+        "title": "中, 희토류 수출 제한 확대 검토",
+        "summary": "美 칩 수출통제법에 맞서 中이 희토류 수출 제한 확대까지 검토한다는 보도예요",
+        "source": "Investing.com",
+        "sourceUrl": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-5102036",
+        "note": "韓 반도체 공급망 리스크예요"
+      },
+      {
+        "rank": "08",
+        "category": "환율",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "달러, 2015년 이후 최고의 한 해",
+        "summary": "달러가 연간 9% 가까이 오르며 2015년 이후 최대 상승을 기록했어요",
+        "source": "Investing.com",
+        "sourceUrl": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
+        "note": "원화 약세 압력 요인이에요"
+      },
+      {
+        "rank": "09",
+        "category": "기업",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "구리 관세에 프리포트 주가 급등",
+        "summary": "구리 관세 발표 뒤 프리포트-맥모란 등 美 구리 광산주가 크게 올랐어요",
+        "source": "Yahoo Finance",
+        "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/trekor-metals-soars-14-freeport-161936042.html",
+        "note": "비철금속주 동조 여부 주목"
+      },
+      {
+        "rank": "10",
+        "category": "美 증시",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "에너지, 2026년 최고 섹터 등극",
+        "summary": "에너지 섹터 ETF가 연간 40% 넘게 오르며 S&P 500 섹터 중 1위로 마감했어요",
+        "source": "Yahoo Finance",
+        "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+        "note": "에너지 순환매 흐름 참고해요"
+      },
+      {
+        "rank": "11",
+        "category": "글로벌 증시",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "유럽 증시 연 12%↑, 4년 연속 상승",
+        "summary": "STOXX 600이 연간 12% 올라 2년 연속 S&P 500을 앞섰어요",
+        "source": "Yahoo Finance",
+        "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-ease-eve-cap-085212831.html",
+        "note": "美 밖 자산 선호 흐름이에요"
+      },
+      {
+        "rank": "12",
+        "category": "가상자산",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "비트코인, 첫 2년 연속 하락",
+        "summary": "비트코인이 사상 처음 2년 연속 연간 하락을 기록할 전망이에요",
+        "source": "Yahoo Finance",
+        "sourceUrl": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-track-first-ever-back-140100295.html",
+        "note": "위험자산 심리 위축 신호예요"
+      }
+    ],
+    "domestic": [
+      {
+        "rank": "01",
+        "category": "해외증시",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "뉴욕증시, 유가·구리 관세에 하락",
+        "summary": "국제유가 급등과 구리 관세 우려에 뉴욕증시가 하락했고 나스닥은 0.96% 내렸어요",
+        "source": "이투데이",
+        "sourceUrl": "https://www.etoday.co.kr/news/view/2667542",
+        "note": "4일 첫 장 반도체 부담 가능"
+      },
+      {
+        "rank": "02",
+        "category": "시장일정",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "새해 증시 1월 4일 오전 10시 개장",
+        "summary": "개장식 영향으로 새해 첫 거래일 정규장이 평소보다 1시간 늦게 열려요",
+        "source": "뉴스1",
+        "sourceUrl": "https://www.news1.kr/finance/general-stock/6389938",
+        "note": "첫날 거래시간 단축 유의해요"
+      },
+      {
+        "rank": "03",
+        "category": "환율",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "달러·원 1326.1원, 1년새 113원↓",
+        "summary": "연말 수출기업 매도에 원·달러 환율이 6.9원 내린 1,326.1원에 마감했어요",
+        "source": "뉴스1",
+        "sourceUrl": "https://www.news1.kr/finance/market-exr/6404708",
+        "note": "원화 강세는 외인 수급에 우호적"
+      },
+      {
+        "rank": "04",
+        "category": "전망",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "2027 코스피, 9천피 vs 5천피 밑",
+        "summary": "증권가의 내년 코스피 전망이 극단적으로 엇갈리고 있어요",
+        "source": "파이낸셜뉴스",
+        "sourceUrl": "https://www.fnnews.com/news/202612310702510090",
+        "note": "전망 편차가 큰 해예요"
+      },
+      {
+        "rank": "05",
+        "category": "전망",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "증권사 11곳, 코스피 4000~9300",
+        "summary": "반등 폭은 삼성전자·SK하이닉스 이익 지속과 주주환원에 달렸다는 분석이에요",
+        "source": "뉴스핌",
+        "sourceUrl": "https://www.newspim.com/news/view/20261229000951",
+        "note": "반도체 이익 지속성이 관건이에요"
+      },
+      {
+        "rank": "06",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "neg",
+        "title": "美 칩 통제법 새해 발효, 삼성·SK 신중",
+        "summary": "中 공장은 예외지만 장비 반입 승인 등 변수가 남아 있어요",
+        "source": "헤럴드경제",
+        "sourceUrl": "https://biz.heraldcorp.com/article/10984879",
+        "note": "장비 반입 승인 여부 주목해요"
+      },
+      {
+        "rank": "07",
+        "category": "원자재",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "트럼프, 정제 구리 15% 관세 서명",
+        "summary": "1월 1일부터 15%, 2028년부터 30%로 관세가 오르는 포고문에 서명했어요",
+        "source": "뉴스핌",
+        "sourceUrl": "https://www.newspim.com/news/view/20261231000466",
+        "note": "전선·신동 업체 원가 변수예요"
+      },
+      {
+        "rank": "08",
+        "category": "수급",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "개미들, 새해에도 삼전닉스 담을 듯",
+        "summary": "개인 투자자들이 새해 첫 거래일에도 삼성전자·SK하이닉스를 살 것이란 전망이에요",
+        "source": "한국경제",
+        "sourceUrl": "https://www.hankyung.com/article/202612312797i",
+        "note": "개인 매수세 지속 여부 주목"
+      },
+      {
+        "rank": "09",
+        "category": "시장일정",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "새해 첫 주, 삼성 실적부터 CES까지",
+        "summary": "삼성전자 4분기 잠정실적과 CES 2027이 새해 첫 주 핵심 변수로 꼽혀요",
+        "source": "헤럴드경제",
+        "sourceUrl": "https://biz.heraldcorp.com/article/10985580",
+        "note": "8일 삼성 잠정실적이 분수령"
+      },
+      {
+        "rank": "10",
+        "category": "통화정책",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "한은, 새해에도 추가 긴축에 무게",
+        "summary": "한은이 물가·성장·금융안정을 보며 금리를 정하겠다며 긴축 여지를 남겼어요",
+        "source": "파이낸셜뉴스",
+        "sourceUrl": "https://www.fnnews.com/news/202612241615126898",
+        "note": "1월 14일 금통위가 관심이에요"
+      },
+      {
+        "rank": "11",
+        "category": "제도",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "2027년은 주주환원의 해",
+        "summary": "전자주총 의무화 등으로 새해 주총 풍경이 달라질 전망이에요",
+        "source": "헤럴드경제",
+        "sourceUrl": "https://biz.heraldcorp.com/article/10985254",
+        "note": "밸류업 기대가 이어질 수 있어요"
+      },
+      {
+        "rank": "12",
+        "category": "환율",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "내년 환율, 1200원 vs 1500원",
+        "summary": "외국계 IB는 1200원대, 일부 은행은 1460원을 제시해 전망이 엇갈려요",
+        "source": "한국경제",
+        "sourceUrl": "https://www.hankyung.com/article/2026123139701",
+        "note": "환율 방향이 수급 변수예요"
+      }
+    ]
+  },
+  "kr": {
+    "subNote": "오늘(1일)은 신정으로 국내 증시가 휴장해요. 수치는 12월 30일 폐장일 기준으로, 코스피 5,177.80·코스닥 779.11이에요. 환율은 31일 외환시장 마감값이고, 새해 첫 거래는 1월 4일(월) 오전 10시예요.",
+    "subNoteEm": "새해 첫 장은 4일 오전 10시, 美 칩 약세·고금리가 첫 변수",
+    "comment": "국장은 31일부터 1월 3일까지 쉬어요. 폐장일엔 <b style=\"color:var(--blue);\">외국인·기관 동반 매도에 코스피가 1.16% 내렸지만</b> 코스닥은 바이오·2차전지 순환매로 2.27% 올랐어요. 휴장 중 31일 외환시장에선 <b style=\"color:var(--red);\">원·달러가 6.9원 내린 1,326.1원</b>으로 마쳐 연간 113원 하락했어요. 다만 같은 날 뉴욕에선 유가 급등과 구리 관세로 美 10년물이 5.2%대까지 오르고 필라델피아 반도체지수가 2% 가까이 빠졌어요. EWY도 0.44% 내려, 4일 첫 장에선 삼성전자·SK하이닉스에 부담이 될 수 있어요. 오늘 발표되는 12월 수출입동향의 반도체 수출, 8일 삼성전자 잠정실적, 14일 한은 금통위가 새해 초 흐름을 가를 변수예요. 투자 판단은 본인 책임이에요.",
+    "expectedRange": "휴장",
+    "indices": [
+      {
+        "name": "코스피",
+        "tip": "12/30(수) 정규장 종가 · KRX",
+        "value": "5,177.80",
+        "change": "▼ 1.16%",
+        "dir": "down"
+      },
+      {
+        "name": "코스닥",
+        "tip": "12/30(수) 정규장 종가 · KRX",
+        "value": "779.11",
+        "change": "▲ 2.27%",
+        "dir": "up"
+      }
+    ],
+    "flow": [
+      {
+        "key": "원/달러 환율",
+        "value": "1,326.1원 ▼ 6.9원",
+        "dir": "down"
+      },
+      {
+        "key": "EWY (美 상장 한국 ETF)",
+        "value": "$123.19 ▼ 0.44%",
+        "dir": "down"
+      }
+    ],
+    "supply": [
+      {
+        "who": "외국인",
+        "amount": "-2,460억",
+        "dir": "sell"
+      },
+      {
+        "who": "기관",
+        "amount": "-9,197억",
+        "dir": "sell"
+      },
+      {
+        "who": "개인",
+        "amount": "+11,407억",
+        "dir": "buy"
+      }
+    ],
+    "sectorsUp": [
+      {
+        "theme": "2차전지 소재",
+        "stockName": "에코프로비엠",
+        "stockChange": "+9.96%"
+      },
+      {
+        "theme": "바이오 CDMO",
+        "stockName": "삼성바이오로직스",
+        "stockChange": "+8.45%"
+      },
+      {
+        "theme": "바이오시밀러",
+        "stockName": "셀트리온",
+        "stockChange": "+3.56%"
+      },
+      {
+        "theme": "2차전지",
+        "stockName": "LG에너지솔루션",
+        "stockChange": "+3.53%"
+      },
+      {
+        "theme": "태양광",
+        "stockName": "HD현대에너지솔루션",
+        "stockChange": "+2.84%"
+      }
+    ],
+    "sectorsDown": [
+      {
+        "theme": "전자부품",
+        "stockName": "삼성전기",
+        "stockChange": "-3.58%"
+      },
+      {
+        "theme": "반도체 지주",
+        "stockName": "SK스퀘어",
+        "stockChange": "-3.25%"
+      },
+      {
+        "theme": "반도체",
+        "stockName": "SK하이닉스",
+        "stockChange": "-2.85%"
+      },
+      {
+        "theme": "반도체",
+        "stockName": "삼성전자",
+        "stockChange": "-2.76%"
+      },
+      {
+        "theme": "보험",
+        "stockName": "삼성생명",
+        "stockChange": "-1.64%"
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "SK하이닉스",
+        "badge": "美 칩주 약세",
+        "badgeType": "down",
+        "desc": "휴장 중 SOX가 2% 가까이 빠져 4일 첫 장 출발을 지켜볼 만해요"
+      },
+      {
+        "name": "삼성전자",
+        "badge": "8일 잠정실적",
+        "badgeType": "default",
+        "desc": "8일 4분기 잠정실적 발표가 예상돼 새해 첫 주 핵심 변수예요"
+      },
+      {
+        "name": "풍산",
+        "badge": "구리 관세",
+        "badgeType": "default",
+        "desc": "美 정제 구리 15% 관세 시행으로 구리값 변동성이 커질 수 있어요"
+      },
+      {
+        "name": "삼성바이오로직스",
+        "badge": "JPM 컨퍼런스",
+        "badgeType": "up",
+        "desc": "폐장일 8.45% 올랐고 11일 JPM 헬스케어 행사가 관심이에요"
+      }
+    ],
+    "health": [
+      {
+        "key": "투자자 예탁금",
+        "tip": "대기 자금 · 12/22 금투협(최신 확인분)",
+        "value": "88.6조",
+        "subIcon": "▼",
+        "subDir": "down"
+      },
+      {
+        "key": "신용융자 잔고",
+        "tip": "빚투 규모 · 12/22 금투협 · 14거래일 연속 증가",
+        "value": "25.9조",
+        "subIcon": "▲",
+        "subDir": "up"
+      }
+    ]
+  },
+  "calendar": {
+    "subNote": "오늘은 신정으로 韓·美 증시가 모두 쉬어요. 국내에선 12월·연간 수출입동향이 나오고, 美 칩 수출통제법과 정제 구리 15% 관세가 오늘부터 시행돼요.",
+    "subNoteEm": "韓·美 신정 휴장 · 12월 수출 발표 · 칩 통제법·구리 관세 시행",
+    "riskSentiment": "위험회피 우위",
+    "domestic": {
+      "timed": [],
+      "untimed": [
+        {
+          "event": "신정 국내 증시 휴장",
+          "when": "종일"
+        },
+        {
+          "event": "2026년 12월 및 연간 수출입동향 (산업통상자원부)",
+          "when": "오전 발표 예정"
+        }
+      ]
+    },
+    "global": {
+      "timed": [],
+      "untimed": [
+        {
+          "event": "신정 美 증시 휴장",
+          "when": "종일"
+        },
+        {
+          "event": "美 수출통제 현대화법 발효",
+          "when": "1월 1일부"
+        },
+        {
+          "event": "美 정제 구리 15% 관세 시행",
+          "when": "1월 1일부"
+        }
+      ]
+    },
+    "theme": "오늘은 국내 증시가 쉬어요. 휴장 중 美 증시는 유가 급등과 구리 관세에 나흘째 내렸고 반도체지수도 2% 가까이 빠져, 4일 첫 장에선 반도체 대형주 부담으로 이어질 수 있어요. 오늘 나오는 12월 반도체 수출과 美 칩 통제법 발효 뒤 中 대응이 새해 첫 주 변수예요.",
+    "checks": [
+      "12월 수출입동향의 반도체 수출 증가율과 연간 수출 1조 달러 돌파 규모",
+      "美 칩 수출통제법 발효 뒤 中 희토류 대응 수위",
+      "정제 구리 관세 시행 뒤 구리값과 전선·비철금속주 흐름",
+      "1월 4일 오전 10시 개장 뒤 외국인 현물 수급 방향",
+      "8일 삼성전자 4분기 잠정실적과 美 12월 고용지표"
+    ]
+  },
+  "calendarWeek": {
+    "start": "2026-12-27",
+    "end": "2027-01-02",
+    "days": [
+      {
+        "date": "2026-12-27",
+        "weekday": "일",
+        "items": [
+          {
+            "region": "global",
+            "event": "트럼프, 칩 수출통제법 서명 없이 발효 허용 발표",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-28",
+        "weekday": "월",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "12월 결산 배당 수령 위한 최종 매수일",
+            "important": true,
+            "category": "market"
+          },
+          {
+            "region": "global",
+            "event": "성탄 연휴 뒤 美 증시 거래 재개",
+            "important": false,
+            "category": "market",
+            "time": "23:30"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-29",
+        "weekday": "화",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "12월 결산법인 배당락일",
+            "important": true,
+            "category": "market"
+          },
+          {
+            "region": "global",
+            "event": "S&P 500·다우 데드크로스 발생 (美 증시 이틀째 하락)",
+            "important": false,
+            "category": "market"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "weekday": "수",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "2026년 국내 증시 폐장일 (최종 매매거래일)",
+            "important": true,
+            "category": "market"
+          },
+          {
+            "region": "global",
+            "event": "美 증시 3일 연속 하락 (다우 5만선 붕괴)",
+            "important": false,
+            "category": "market"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-31",
+        "weekday": "목",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 FOMC 의사록 공개 (12월 회의분, 현지 30일 14:00)",
+            "important": true,
+            "category": "policy",
+            "time": "04:00"
+          },
+          {
+            "region": "domestic",
+            "event": "연말 국내 증시 휴장",
+            "important": true,
+            "category": "holiday"
+          },
+          {
+            "region": "global",
+            "event": "中 12월 공식 제조업 PMI",
+            "important": false,
+            "category": "macro",
+            "time": "10:30"
+          },
+          {
+            "region": "global",
+            "event": "美 주간 신규 실업수당 청구",
+            "important": false,
+            "category": "macro",
+            "time": "22:30"
+          },
+          {
+            "region": "global",
+            "event": "트럼프, 정제 구리 15% 관세 포고 (1/1 시행)",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "2026년 美 증시 마지막 거래일 (4일 연속 하락)",
+            "important": false,
+            "category": "market"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "금",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "신정 국내 증시 휴장",
+            "important": true,
+            "category": "holiday"
+          },
+          {
+            "region": "global",
+            "event": "신정 美 증시 휴장",
+            "important": true,
+            "category": "holiday"
+          },
+          {
+            "region": "domestic",
+            "event": "2026년 12월 및 연간 수출입동향 (산업통상자원부)",
+            "important": true,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "美 수출통제 현대화법 발효",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "美 정제 구리 15% 관세 시행",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-02",
+        "weekday": "토",
+        "items": []
+      }
+    ]
+  },
+  "calendarMonth": {
+    "year": 2027,
+    "month": 1,
+    "days": [
+      {
+        "date": "2027-01-01",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "신정 국내 증시 휴장",
+            "important": true,
+            "category": "holiday"
+          },
+          {
+            "region": "global",
+            "event": "신정 美 증시 휴장",
+            "important": true,
+            "category": "holiday"
+          },
+          {
+            "region": "domestic",
+            "event": "2026년 12월 및 연간 수출입동향 (산업통상자원부)",
+            "important": true,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "美 수출통제 현대화법 발효",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "美 정제 구리 15% 관세 시행",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-04",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "2027년 국내 증시 개장 (정규장 오전 10시 개장)",
+            "important": true,
+            "category": "market"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-06",
+        "items": [
+          {
+            "region": "global",
+            "event": "CES 2027 개막 (라스베이거스, 1/6~9)",
+            "important": true,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-08",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "삼성전자 2026년 4분기 잠정실적 (예상)",
+            "important": true,
+            "category": "earnings"
+          },
+          {
+            "region": "global",
+            "event": "美 12월 고용보고서",
+            "important": true,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-11",
+        "items": [
+          {
+            "region": "global",
+            "event": "JPM Healthcare 2027 개막 (샌프란시스코, 1/11~14)",
+            "important": true,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-13",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 12월 소비자물가지수(CPI)",
+            "important": true,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-14",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "한은 금통위 통화정책방향 결정",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "TSMC 2026년 4분기 실적 발표",
+            "important": true,
+            "category": "earnings"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-18",
+        "items": [
+          {
+            "region": "global",
+            "event": "마틴 루서 킹 데이 美 증시 휴장",
+            "important": false,
+            "category": "holiday"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-28",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 FOMC 금리 결정 (현지 27일)",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      }
+    ]
+  }
+}
