@@ -1,0 +1,889 @@
+{
+  "date": "2027-01-02",
+  "weekday": "토",
+  "generatedAt": "2027-01-02T08:03:00+09:00",
+  "us": {
+    "subNote": "오늘(2일)은 주말이라 美 증시가 쉬어요. 12월 31일(목) 마감값 기준이고, 섹터는 에너지·산업재·IT는 마감, 나머지는 장중 집계 기준이에요.",
+    "subNoteEm": "英 이란 대사관 철수·브렌트 90달러, 새해 첫 주는 고용지표가 분수령",
+    "comment": "美 증시는 지난 31일 나흘 연속 하락으로 2026년을 마쳤어요(<b style=\"color:var(--blue);\">S&P 500 -0.90%, 나스닥 -0.96%, 다우 -0.88%</b>). 휴장 중에도 이란 변수는 이어졌는데, 트럼프 대통령이 \"임박한 공습은 없다\"고 했지만 1일 영국이 이란 주재 인력을 철수하면서 긴장이 가라앉지 않았어요. 연말 <b style=\"color:var(--blue);\">브렌트유는 7.1% 뛴 90.33달러, WTI는 80.87달러</b>로 마감했고, 美 10년물도 5.2%대에 머물러 있어요. 새해 첫 주 최대 변수는 <b style=\"color:var(--blue);\">8일(22:30 KST) 12월 고용보고서</b>로, 시장은 6.7만 명 증가·실업률 4.1%를 예상해요. 결과에 따라 1월 FOMC 금리 인상 확률이 흔들릴 수 있어요. 필라델피아 반도체지수가 연말 2% 가까이 빠진 만큼, 4일 아시아 장에서는 반도체 대형주 출발을 지켜볼 만해요. 투자 판단은 본인 책임이에요.",
+    "indices": [
+      {
+        "name": "S&P 500",
+        "tip": "12/31(목) 정규장 종가",
+        "value": "7,265.61",
+        "change": "▼ 0.90%",
+        "dir": "down"
+      },
+      {
+        "name": "나스닥 종합",
+        "tip": "12/31(목) 정규장 종가",
+        "value": "24,493.17",
+        "change": "▼ 0.96%",
+        "dir": "down"
+      },
+      {
+        "name": "다우존스",
+        "tip": "12/31(목) 정규장 종가",
+        "value": "49,520.78",
+        "change": "▼ 0.88%",
+        "dir": "down"
+      },
+      {
+        "name": "필라델피아 반도체",
+        "tip": "12/31(목) 정규장 종가",
+        "value": "9,305.25",
+        "change": "▼ 1.96%",
+        "dir": "down"
+      }
+    ],
+    "indicators": [
+      {
+        "key": "VIX",
+        "value": "17.68 ▲",
+        "dir": "up"
+      },
+      {
+        "key": "美 10년물",
+        "value": "5.21% ▲",
+        "dir": "up"
+      },
+      {
+        "key": "달러인덱스",
+        "value": "107.5 ▲",
+        "dir": "up"
+      },
+      {
+        "key": "WTI 유가",
+        "value": "$80.87 ▲",
+        "dir": "up"
+      },
+      {
+        "key": "금",
+        "value": "$3,586 ▲",
+        "dir": "up"
+      },
+      {
+        "key": "비트코인",
+        "value": "$51,059 ▲",
+        "dir": "up"
+      }
+    ],
+    "sectorsUp": [
+      {
+        "name": "에너지",
+        "change": "+0.11%"
+      },
+      {
+        "name": "소재",
+        "change": "+0.06%"
+      },
+      {
+        "name": "필수소비재",
+        "change": "-0.52%"
+      },
+      {
+        "name": "헬스케어",
+        "change": "-0.55%"
+      },
+      {
+        "name": "유틸리티",
+        "change": "-0.74%"
+      }
+    ],
+    "sectorsDown": [
+      {
+        "name": "산업재",
+        "change": "-1.49%"
+      },
+      {
+        "name": "IT",
+        "change": "-1.37%"
+      },
+      {
+        "name": "임의소비재",
+        "change": "-1.12%"
+      },
+      {
+        "name": "부동산",
+        "change": "-1.01%"
+      },
+      {
+        "name": "커뮤니케이션",
+        "change": "-0.89%"
+      }
+    ]
+  },
+  "world": {
+    "subNote": "글로벌에선 트럼프 대통령의 '임박한 공습 없다' 발언에도 영국이 이란 주재 인력을 철수하며 유가 긴장이 이어졌어요. 국내에선 2026년 수출이 1조1931억달러로 역대 최대를 기록했고, 4일 새해 첫 장과 8일 삼성전자 잠정실적이 기다리고 있어요.",
+    "subNoteEm": "이란 긴장 속 유가 90달러, 韓 수출 역대 최대로 새해 출발",
+    "global": [
+      {
+        "rank": "01",
+        "category": "지정학",
+        "categoryStyle": "geo",
+        "sentiment": "neg",
+        "title": "英, 이란 대사관 철수…美 추가 공습 저울질",
+        "summary": "영국이 예방 차원에서 이란 주재 인력을 철수했고, 이란 외무장관은 군이 '장전 완료' 상태라고 밝혔어요.",
+        "source": "CNBC",
+        "sourceUrl": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+        "note": "유가 변동성, 아시아 장 부담 요인"
+      },
+      {
+        "rank": "02",
+        "category": "원자재",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "브렌트유 7% 급등, 90달러로 2026년 마감",
+        "summary": "12월 31일 브렌트유는 7.1% 오른 90.33달러, WTI는 5.9% 오른 80.87달러에 마감했어요.",
+        "source": "Yahoo Finance",
+        "sourceUrl": "https://finance.yahoo.com/energy/articles/oil-ends-2026-little-stock-142035915.html",
+        "note": "정유·항공주 희비, 물가 부담 확대"
+      },
+      {
+        "rank": "03",
+        "category": "지정학",
+        "categoryStyle": "geo",
+        "sentiment": "neg",
+        "title": "이란 전쟁, 2027년에도 장기 대치 전망",
+        "summary": "전문가들은 협상이 교착된 채 호르무즈 해협 긴장이 이어지는 장기 대치 가능성을 높게 봤어요.",
+        "source": "CNBC",
+        "sourceUrl": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+        "note": "유가 지정학 프리미엄 지속 가능성"
+      },
+      {
+        "rank": "04",
+        "category": "증시전망",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "새해 첫 주 美 증시, 고용지표가 분수령",
+        "summary": "美 증시는 4~8일 새해 첫 주를 맞고, 8일 나오는 12월 고용보고서가 최대 변수로 꼽혀요.",
+        "source": "CNBC",
+        "sourceUrl": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
+        "note": "8일 22:30 KST 고용지표 주목"
+      },
+      {
+        "rank": "05",
+        "category": "거시",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "12월 고용 6.7만 명 증가·실업률 4.1% 예상",
+        "summary": "LSEG 조사에서 12월 비농업 고용은 6.7만 명 늘고 실업률은 4.1%로 소폭 오를 것으로 예상됐어요.",
+        "source": "Yahoo Finance",
+        "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/jobs-data-could-early-2027-110133448.html",
+        "note": "1월 FOMC 인상 확률 좌우 변수"
+      },
+      {
+        "rank": "06",
+        "category": "원자재",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "2027 에너지 투자, 이란·호르무즈가 핵심",
+        "summary": "CNBC는 이란·호르무즈 해협·후티 공격이 2027년 유가 흐름의 상당 부분을 좌우할 것으로 봤어요.",
+        "source": "CNBC",
+        "sourceUrl": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+        "note": "유가 방향이 국내 물가·환율 변수"
+      },
+      {
+        "rank": "07",
+        "category": "원자재",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "로이터 조사, 2027년 WTI 평균 77달러",
+        "summary": "애널리스트 29명은 공급 과잉으로 2027년 브렌트 82달러, WTI 77달러 안팎을 예상했어요.",
+        "source": "Investing.com",
+        "sourceUrl": "https://au.investing.com/news/commodities-news/oil-prices-seen-easing-in-2027-as-supply-set-to-grow--reuters-poll-4859225",
+        "note": "유가 안정 시 韓 무역수지에 우호적"
+      },
+      {
+        "rank": "08",
+        "category": "지정학",
+        "categoryStyle": "geo",
+        "sentiment": "neu",
+        "title": "2027 투자 리스크, 전쟁·해킹·AI 경쟁",
+        "summary": "로이터 분석에서 투자자들은 전쟁·사이버 해킹·AI 패권 경쟁을 2027년 주요 지정학 리스크로 꼽았어요.",
+        "source": "Investing.com",
+        "sourceUrl": "https://www.investing.com/news/economy-news/analysiswars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchlist-5108464",
+        "note": "韓 반도체·수출주 변동성 요인"
+      },
+      {
+        "rank": "09",
+        "category": "글로벌 증시",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "MSCI 한국, 2026년 42%↑ 아시아 1위",
+        "summary": "MSCI 한국지수는 달러 기준 42% 올라 아시아 최고, MSCI 중국은 23% 내려 최악이었어요.",
+        "source": "SCMP",
+        "sourceUrl": "https://www.scmp.com/opinion/asia-opinion/article/3378948/why-future-asian-economies-and-markets-2027-k-shaped",
+        "note": "AI 쏠린 韓·대만, 양극화 주의"
+      },
+      {
+        "rank": "10",
+        "category": "지정학",
+        "categoryStyle": "geo",
+        "sentiment": "neg",
+        "title": "中, 美 칩 규제 시 희토류 추가 제한 가능",
+        "summary": "금속 분석가는 美 칩 수출통제가 시행되면 中이 희토류 수출을 더 조일 수 있다고 봤어요.",
+        "source": "SCMP",
+        "sourceUrl": "https://scmp.com/economy/china-economy/article/3378024/china-could-restrict-rare-earth-exports-if-us-passes-new-chip-controls-analyst",
+        "note": "韓 반도체 소재 공급망 점검 필요"
+      },
+      {
+        "rank": "11",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "neu",
+        "title": "2027년 글로벌 반도체 판도는?",
+        "summary": "닛케이아시아는 AI 수요와 美中 기술 경쟁 속 2027년 글로벌 반도체 경쟁 구도를 짚었어요.",
+        "source": "Nikkei",
+        "sourceUrl": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-how-will-the-global-chip-game-unfold-in-2027",
+        "note": "HBM 주도권, 삼성·SK 영향 주목"
+      },
+      {
+        "rank": "12",
+        "category": "증시전망",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "월가 2027 강세론, S&P 1만 전망도",
+        "summary": "조정 우려에도 월가는 2027년을 낙관했고, 한 CIO는 S&P 500 1만(45%↑)을 제시했어요.",
+        "source": "Yahoo Finance",
+        "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/stock-market-correction-whatever-wall-000217549.html",
+        "note": "美 강세 시 외국인 수급 개선 기대"
+      }
+    ],
+    "domestic": [
+      {
+        "rank": "01",
+        "category": "수출",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "2026년 수출 1조1931억달러, 역대 최대",
+        "summary": "2026년 연간 수출이 1조1931억달러로 집계돼 역대 최대 기록을 새로 썼어요.",
+        "source": "뉴스1",
+        "sourceUrl": "https://www.news1.kr/economy/idustry-trade/6405176",
+        "note": "수출 호조, 기업 실적 기대 뒷받침"
+      },
+      {
+        "rank": "02",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "pos",
+        "title": "반도체 수출 3배, 韓 세계 4위 수출국 눈앞",
+        "summary": "AI 투자 확대로 반도체·컴퓨터 수출이 급증하며 한국이 사상 첫 세계 4위 수출국을 바라보고 있어요.",
+        "source": "한국경제",
+        "sourceUrl": "https://www.hankyung.com/article/2027010152331",
+        "note": "반도체 쏠림 속 대형주 실적 기대"
+      },
+      {
+        "rank": "03",
+        "category": "증시",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "코스피 연 22.9%↑ G20 1위, 고점比 43%↓",
+        "summary": "코스피는 2026년 22.9% 올라 G20 1위였지만 여름 고점 대비 43% 빠져 체감은 약세장이었어요.",
+        "source": "파이낸셜뉴스",
+        "sourceUrl": "https://www.fnnews.com/news/202612302315049688",
+        "note": "고점 부담 줄었지만 변동성은 여전"
+      },
+      {
+        "rank": "04",
+        "category": "수급",
+        "categoryStyle": "default",
+        "sentiment": "neg",
+        "title": "외국인 232조 역대급 매도, 개인 88조 매수",
+        "summary": "2026년 외국인은 코스피에서 232조원을 순매도해 역대 최대였고, 개인은 88조원을 사들였어요.",
+        "source": "한국경제",
+        "sourceUrl": "https://www.hankyung.com/article/2026123125276",
+        "note": "새해 외국인 복귀 여부가 관건"
+      },
+      {
+        "rank": "05",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "neu",
+        "title": "PER 3.5배 코스피, 반등 열쇠는 삼성전자",
+        "summary": "삼성전자 4분기 영업이익 컨센서스가 126조원에 달해 코스피 반등의 열쇠로 꼽히고 있어요.",
+        "source": "파이낸셜뉴스",
+        "sourceUrl": "https://www.fnnews.com/news/202612311021198269",
+        "note": "8일 잠정실적이 새해 첫 변수"
+      },
+      {
+        "rank": "06",
+        "category": "전자부품",
+        "categoryStyle": "tech",
+        "sentiment": "pos",
+        "title": "삼성전기, AI서버 호황에 영업익 2조 시대",
+        "summary": "AI 서버용 부품 수요가 늘면서 삼성전기가 연간 영업이익 2조원 시대를 열었어요.",
+        "source": "한국경제",
+        "sourceUrl": "https://www.hankyung.com/article/2026122991751",
+        "note": "AI 부품주 실적 차별화 주목"
+      },
+      {
+        "rank": "07",
+        "category": "반도체",
+        "categoryStyle": "tech",
+        "sentiment": "pos",
+        "title": "삼성전자, 올해 영업익 500조 시대 넘본다",
+        "summary": "2026년 연간 영업이익이 380조원대로 추정되는 가운데 올해는 500조원 시대를 넘본다는 분석이에요.",
+        "source": "헤럴드경제",
+        "sourceUrl": "https://biz.heraldcorp.com/article/10985815",
+        "note": "실적 눈높이 상향 여부 주목"
+      },
+      {
+        "rank": "08",
+        "category": "기업",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "이재용, 2일 사장단 만찬…AI·로봇 논의",
+        "summary": "이재용 회장이 2일 전 계열사 사장단과 신년 만찬을 열고 AI·로봇 등 미래 사업 전략을 논의할 전망이에요.",
+        "source": "뉴스핌",
+        "sourceUrl": "https://www.newspim.com/news/view/20261227000062",
+        "note": "로봇·공조 신사업 메시지 주목"
+      },
+      {
+        "rank": "09",
+        "category": "산업정책",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "삼성·SK 800조 투자 호남 반도체 산단",
+        "summary": "삼성전자·SK하이닉스가 800조원을 투자하는 호남 반도체 산단은 용인보다 86% 넓은 규모예요.",
+        "source": "뉴스1",
+        "sourceUrl": "https://www.news1.kr/local/gwangju-jeonnam/6403547",
+        "note": "7일 입주 협약식, 소부장 관심"
+      },
+      {
+        "rank": "10",
+        "category": "증시제도",
+        "categoryStyle": "default",
+        "sentiment": "pos",
+        "title": "배당 분리과세 확대·자사주 소각 기한 도래",
+        "summary": "새해부터 신규 자사주 매입·소각 실적도 고배당기업 분리과세 요건의 주주환원으로 인정돼요.",
+        "source": "헤럴드경제",
+        "sourceUrl": "https://biz.heraldcorp.com/article/10984291",
+        "note": "주주환원 확대 기업 재평가 기대"
+      },
+      {
+        "rank": "11",
+        "category": "IT",
+        "categoryStyle": "tech",
+        "sentiment": "neu",
+        "title": "60주년 CES 2027, '행동하는 AI' 격돌",
+        "summary": "6~9일 열리는 CES 2027은 답하는 AI에서 행동하는 AI로의 전환이 핵심 화두로 꼽혀요.",
+        "source": "뉴스1",
+        "sourceUrl": "https://www.news1.kr/industry/general-industry/6383307",
+        "note": "로봇·AI 가전 테마 관심 확대 가능"
+      },
+      {
+        "rank": "12",
+        "category": "수급",
+        "categoryStyle": "default",
+        "sentiment": "neu",
+        "title": "빚투 26조 다시 증가…개미, 로봇에 베팅",
+        "summary": "신용융자 잔고가 26조원대로 다시 늘었고, 개인은 삼성전자·SK하이닉스 대신 로봇주로 눈을 돌렸어요.",
+        "source": "파이낸셜뉴스",
+        "sourceUrl": "https://www.fnnews.com/news/202612290601552875",
+        "note": "레버리지 확대, 변동성 주의"
+      }
+    ]
+  },
+  "kr": {
+    "subNote": "오늘(2일)은 주말이라 국내 증시가 쉬어요. 수치는 12월 30일 폐장일 기준(코스피 5,177.80·코스닥 779.11)이고, 환율은 31일 외환시장 마감값이에요. 새해 첫 거래는 4일(월) 오전 10시예요.",
+    "subNoteEm": "2026년 수출 1조1931억달러 역대 최대, 4일 첫 장은 반도체가 시험대",
+    "comment": "국장은 4일(월) 오전 10시 새해 첫 장을 열어요. 지난해 코스피는 <b style=\"color:var(--red);\">22.9% 올라 G20 1위</b>였지만 여름 고점 대비로는 43% 빠졌고, <b style=\"color:var(--blue);\">외국인은 232조원을 순매도해 역대 최대</b>를 기록했어요. 휴장 중 반가운 소식은 수출이에요. <b style=\"color:var(--red);\">2026년 연간 수출이 1조1931억달러로 역대 최대</b>였고, 반도체가 그 중심이었어요. 다만 같은 기간 뉴욕에선 필라델피아 반도체지수가 2% 가까이 빠지고 브렌트유가 90달러로 뛰어, 첫 장에선 삼성전자·SK하이닉스 흐름과 외국인 복귀 여부를 지켜볼 만해요. 8일 삼성전자 4분기 잠정실적(영업이익 컨센서스 126조원 안팎)과 7일 호남 반도체 산단 협약, CES 2027이 새해 첫 주 변수예요. 투자 판단은 본인 책임이에요.",
+    "expectedRange": "휴장",
+    "indices": [
+      {
+        "name": "코스피",
+        "tip": "12/30(수) 정규장 종가 · KRX",
+        "value": "5,177.80",
+        "change": "▼ 1.16%",
+        "dir": "down"
+      },
+      {
+        "name": "코스닥",
+        "tip": "12/30(수) 정규장 종가 · KRX",
+        "value": "779.11",
+        "change": "▲ 2.27%",
+        "dir": "up"
+      }
+    ],
+    "flow": [
+      {
+        "key": "원/달러 환율",
+        "value": "1,326.1원 ▼ 6.9원",
+        "dir": "down"
+      },
+      {
+        "key": "EWY (美 상장 한국 ETF)",
+        "value": "$123.19 ▼ 0.44%",
+        "dir": "down"
+      }
+    ],
+    "supply": [
+      {
+        "who": "외국인",
+        "amount": "-2,460억",
+        "dir": "sell"
+      },
+      {
+        "who": "기관",
+        "amount": "-9,197억",
+        "dir": "sell"
+      },
+      {
+        "who": "개인",
+        "amount": "+11,407억",
+        "dir": "buy"
+      }
+    ],
+    "sectorsUp": [
+      {
+        "theme": "2차전지 소재",
+        "stockName": "에코프로비엠",
+        "stockChange": "+9.96%"
+      },
+      {
+        "theme": "바이오 CDMO",
+        "stockName": "삼성바이오로직스",
+        "stockChange": "+8.45%"
+      },
+      {
+        "theme": "바이오시밀러",
+        "stockName": "셀트리온",
+        "stockChange": "+3.56%"
+      },
+      {
+        "theme": "2차전지",
+        "stockName": "LG에너지솔루션",
+        "stockChange": "+3.53%"
+      },
+      {
+        "theme": "태양광",
+        "stockName": "HD현대에너지솔루션",
+        "stockChange": "+2.84%"
+      }
+    ],
+    "sectorsDown": [
+      {
+        "theme": "전자부품",
+        "stockName": "삼성전기",
+        "stockChange": "-3.58%"
+      },
+      {
+        "theme": "반도체 지주",
+        "stockName": "SK스퀘어",
+        "stockChange": "-3.25%"
+      },
+      {
+        "theme": "반도체",
+        "stockName": "SK하이닉스",
+        "stockChange": "-2.85%"
+      },
+      {
+        "theme": "반도체",
+        "stockName": "삼성전자",
+        "stockChange": "-2.76%"
+      },
+      {
+        "theme": "보험",
+        "stockName": "삼성생명",
+        "stockChange": "-1.64%"
+      }
+    ],
+    "watchlist": [
+      {
+        "name": "SK하이닉스",
+        "badge": "美 칩주 약세",
+        "badgeType": "down",
+        "desc": "연말 SOX가 2% 가까이 빠져 4일 첫 장 출발을 지켜볼 만해요"
+      },
+      {
+        "name": "삼성전자",
+        "badge": "8일 잠정실적",
+        "badgeType": "default",
+        "desc": "4분기 영업이익 컨센서스가 126조원 안팎이라 실적 확인이 관건이에요"
+      },
+      {
+        "name": "삼성전기",
+        "badge": "AI서버 호황",
+        "badgeType": "default",
+        "desc": "영업익 2조원 시대를 열었지만 폐장일 3.58% 내려 반등 여부가 관심이에요"
+      },
+      {
+        "name": "풍산",
+        "badge": "구리 관세",
+        "badgeType": "default",
+        "desc": "美 정제 구리 관세 시행으로 구리값 변동성이 커질 수 있어요"
+      }
+    ],
+    "health": [
+      {
+        "key": "투자자 예탁금",
+        "tip": "대기 자금 · 12/24 금투협(최신 확인분)",
+        "value": "85.8조",
+        "subIcon": "▼",
+        "subDir": "down"
+      },
+      {
+        "key": "신용융자 잔고",
+        "tip": "빚투 규모 · 12/24 금투협",
+        "value": "26.3조",
+        "subIcon": "▲",
+        "subDir": "up"
+      }
+    ]
+  },
+  "calendar": {
+    "subNote": "오늘은 주말이라 韓·美 증시가 모두 쉬고 주요 일정이 없어요. 다음 주엔 4일 국장 개장, 6일 CES 개막, 8일 삼성전자 잠정실적과 美 고용지표가 이어져요.",
+    "subNoteEm": "주말 일정 없음 · 다음 주 삼성 실적·美 고용·CES 대기",
+    "riskSentiment": "위험회피 우위",
+    "domestic": {
+      "timed": [],
+      "untimed": []
+    },
+    "global": {
+      "timed": [],
+      "untimed": []
+    },
+    "theme": "주말이라 국내 증시는 쉬어요. 휴장 중 연간 수출 역대 최대 소식과 美 반도체 약세·유가 급등이 엇갈려, 4일 첫 장에선 반도체 대형주와 외국인 수급 방향이 관전 포인트예요. 8일 삼성전자 잠정실적이 새해 첫 주 분위기를 가를 수 있어요.",
+    "checks": [
+      "4일 오전 10시 개장 뒤 외국인 현물 수급 방향",
+      "이란 긴장 속 브렌트유 90달러선 유지 여부와 정유·항공주 흐름",
+      "8일 삼성전자 4분기 잠정실적과 컨센서스(126조원 안팎) 비교",
+      "8일 22:30 KST 美 12월 고용보고서와 1월 FOMC 인상 확률",
+      "10일 中 희토류 통제 유예 종료 전후 반도체 소재주 흐름"
+    ]
+  },
+  "calendarWeek": {
+    "start": "2026-12-27",
+    "end": "2027-01-02",
+    "days": [
+      {
+        "date": "2026-12-27",
+        "weekday": "일",
+        "items": [
+          {
+            "region": "global",
+            "event": "트럼프, 칩 수출통제법 서명 없이 발효 허용 발표",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-28",
+        "weekday": "월",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "12월 결산 배당 수령 위한 최종 매수일",
+            "important": true,
+            "category": "market"
+          },
+          {
+            "region": "global",
+            "event": "성탄 연휴 뒤 美 증시 거래 재개",
+            "important": false,
+            "category": "market",
+            "time": "23:30"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-29",
+        "weekday": "화",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "12월 결산법인 배당락일",
+            "important": true,
+            "category": "market"
+          },
+          {
+            "region": "global",
+            "event": "S&P 500·다우 데드크로스 발생 (美 증시 이틀째 하락)",
+            "important": false,
+            "category": "market"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "weekday": "수",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "2026년 국내 증시 폐장일 (최종 매매거래일)",
+            "important": true,
+            "category": "market"
+          },
+          {
+            "region": "global",
+            "event": "美 증시 3일 연속 하락 (다우 5만선 붕괴)",
+            "important": false,
+            "category": "market"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-31",
+        "weekday": "목",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 FOMC 의사록 공개 (12월 회의분, 현지 30일 14:00)",
+            "important": true,
+            "category": "policy",
+            "time": "04:00"
+          },
+          {
+            "region": "domestic",
+            "event": "연말 국내 증시 휴장",
+            "important": true,
+            "category": "holiday"
+          },
+          {
+            "region": "global",
+            "event": "中 12월 공식 제조업 PMI",
+            "important": false,
+            "category": "macro",
+            "time": "10:30"
+          },
+          {
+            "region": "global",
+            "event": "美 주간 신규 실업수당 청구",
+            "important": false,
+            "category": "macro",
+            "time": "22:30"
+          },
+          {
+            "region": "global",
+            "event": "트럼프, 정제 구리 15% 관세 포고 (1/1 시행)",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "2026년 美 증시 마지막 거래일 (4일 연속 하락)",
+            "important": false,
+            "category": "market"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "금",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "신정 국내 증시 휴장",
+            "important": true,
+            "category": "holiday"
+          },
+          {
+            "region": "global",
+            "event": "신정 美 증시 휴장",
+            "important": true,
+            "category": "holiday"
+          },
+          {
+            "region": "domestic",
+            "event": "2026년 12월 및 연간 수출입동향 (산업통상자원부)",
+            "important": true,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "美 수출통제 현대화법 발효",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "美 정제 구리 15% 관세 시행",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-02",
+        "weekday": "토",
+        "items": []
+      }
+    ]
+  },
+  "calendarMonth": {
+    "year": 2027,
+    "month": 1,
+    "days": [
+      {
+        "date": "2027-01-01",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "신정 국내 증시 휴장",
+            "important": true,
+            "category": "holiday"
+          },
+          {
+            "region": "global",
+            "event": "신정 美 증시 휴장",
+            "important": true,
+            "category": "holiday"
+          },
+          {
+            "region": "domestic",
+            "event": "2026년 12월 및 연간 수출입동향 (산업통상자원부)",
+            "important": true,
+            "category": "macro"
+          },
+          {
+            "region": "global",
+            "event": "美 수출통제 현대화법 발효",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "美 정제 구리 15% 관세 시행",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-04",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "2027년 국내 증시 개장 (정규장 오전 10시 개장)",
+            "important": true,
+            "category": "market"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-05",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 12월 ISM 제조업지수",
+            "important": true,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-06",
+        "items": [
+          {
+            "region": "global",
+            "event": "CES 2027 개막 (라스베이거스, 1/6~9)",
+            "important": true,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-07",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "호남 반도체 국가산단 기업 입주 협약식 (예정)",
+            "important": false,
+            "category": "industry"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-08",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "삼성전자 2026년 4분기 잠정실적 (예상)",
+            "important": true,
+            "category": "earnings"
+          },
+          {
+            "region": "global",
+            "event": "美 12월 고용보고서",
+            "important": true,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-10",
+        "items": [
+          {
+            "region": "global",
+            "event": "中 희토류 수출통제 확대 유예 종료",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-11",
+        "items": [
+          {
+            "region": "global",
+            "event": "JPM Healthcare 2027 개막 (샌프란시스코, 1/11~14)",
+            "important": true,
+            "category": "conference"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-13",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 12월 소비자물가지수(CPI)",
+            "important": true,
+            "category": "macro"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-14",
+        "items": [
+          {
+            "region": "domestic",
+            "event": "한은 금통위 통화정책방향 결정",
+            "important": true,
+            "category": "policy"
+          },
+          {
+            "region": "global",
+            "event": "TSMC 2026년 4분기 실적 발표",
+            "important": true,
+            "category": "earnings"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-18",
+        "items": [
+          {
+            "region": "global",
+            "event": "마틴 루서 킹 데이 美 증시 휴장",
+            "important": false,
+            "category": "holiday"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-28",
+        "items": [
+          {
+            "region": "global",
+            "event": "美 FOMC 금리 결정 (현지 27일)",
+            "important": true,
+            "category": "policy"
+          }
+        ]
+      }
+    ]
+  }
+}

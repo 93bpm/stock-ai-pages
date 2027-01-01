@@ -6863,7 +6863,39 @@
       "push": {
         "branch": "claude/adoring-fermi-s8d6da"
       }
+    },
+    {
+      "date": "2027-01-02",
+      "time": "08:03",
+      "model": "claude-opus-5.5",
+      "status": "success",
+      "duration_seconds": 324,
+      "tokens_estimated": 280000,
+      "response_size_kb": 31.2,
+      "tool_calls": {
+        "WebFetch": 0,
+        "WebSearch": 38,
+        "Read": 0,
+        "Write": 0,
+        "Bash": 14
+      },
+      "news_count": {
+        "global": 12,
+        "domestic": 12
+      },
+      "source_url_coverage": "24/24",
+      "sources_attempted": {
+        "WebSearch": "36/38 (politico·einfomax 도메인 필터 거부 2건)",
+        "whitelist 3종(local repo)": "3/3",
+        "guides+schema(local repo)": "7/7",
+        "美·韓 시세": "직전 거래일 값 유지(주말·연휴 휴장)",
+        "validate-briefing(ajv)": "HARD 통과"
+      },
+      "masking_used": [],
+      "push": {
+        "branch": "claude/adoring-fermi-x5d3s9"
+      }
     }
   ],
-  "updatedAt": "2027-01-01T08:03:00+09:00"
+  "updatedAt": "2027-01-02T08:03:00+09:00"
 }
